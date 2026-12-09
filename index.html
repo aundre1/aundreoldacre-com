@@ -19,7 +19,8 @@
         .section-title { font-weight: 700; }
         .tab-section.hidden { display: none; }
         .portrait { object-position: center 35%; }
-        .venture-mark { display: grid; place-items: center; width: 6rem; height: 6rem; margin: 0 auto .5rem; border-radius: 1rem; font-weight: 800; }
+        .venture-logo { display: flex; align-items: center; justify-content: center; height: 6.25rem; overflow: hidden; margin-bottom: .75rem; }
+        .venture-logo img { width: min(var(--logo-width), 100%); height: auto; max-width: none; }
         :focus-visible { outline: 2px solid #2563eb !important; outline-offset: 3px; }
         @media (max-width: 640px) {
             .profile-nav { flex-wrap: wrap; gap: .45rem; }
@@ -106,35 +107,55 @@
 
         <!-- Ventures Tab -->
         <section id="ventures" class="tab-section hidden">
-            <h2 class="section-title my-4">Ventures & Entrepreneurship</h2>
+            <h2 class="section-title my-4">Ventures &amp; Entrepreneurship</h2>
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-7">
-                <!-- AoRa Development -->
-                <div class="bg-white p-6 rounded-2xl shadow-md card-hover flex flex-col">
-                    <div class="venture-mark bg-blue-100 text-blue-800 text-2xl" aria-hidden="true">AoRa</div>
-                    <h3 class="text-xl font-bold mb-1 text-blue-700">AoRa Development</h3>
-                    <p class="mb-2">ESG-led sustainable real estate developer: transforming NYC’s built environment through clean energy, off-site construction, and innovative finance. <a href="mailto:aundre@aoradev.com" class="text-blue-700 underline">Contact</a>.</p>
-                    <a href="https://www.aoradev.com/" target="_blank" rel="noopener noreferrer" class="mt-auto text-blue-600 hover:underline font-semibold">Visit AoRa Development</a>
-                </div>
-                <!-- VMIX.TV -->
-                <div class="bg-white p-6 rounded-2xl shadow-md card-hover flex flex-col">
-                    <img src="./assets/vmix-logo.webp" alt="VMIX" class="w-24 h-24 object-contain mx-auto mb-2" />
-                    <h3 class="text-xl font-bold mb-1 text-pink-600">VMIX.TV</h3>
-                    <p class="mb-2">Founded in 2005, VMIX is a creative media & events company delivering music, sports, and entertainment content for major networks and brands around the globe.</p>
-                    <a href="https://www.vmix.tv/" target="_blank" rel="noopener noreferrer" class="mt-auto text-pink-600 hover:underline font-semibold"><i class="fas fa-external-link-alt mr-1"></i>VMIX.TV</a>
-                </div>
-                <!-- Deluxe XL -->
-                <div class="bg-white p-6 rounded-2xl shadow-md card-hover flex flex-col">
-                    <div class="venture-mark bg-yellow-100 text-yellow-800 text-2xl" aria-hidden="true">DXL</div>
-                    <h3 class="text-xl font-bold mb-1 text-yellow-600">Deluxe XL</h3>
-                    <p class="mb-2">Innovative mobile entertainment platform—a state-of-the-art events and experiential marketing vehicle for national tours and major brands.</p>
-                    <a href="https://www.deluxexl.com/" target="_blank" rel="noopener noreferrer" class="mt-auto text-yellow-700 hover:underline font-semibold"><i class="fas fa-external-link-alt mr-1"></i>DeluxeXL.com</a>
-                </div>
-                <!-- CustaKey -->
-                <div class="bg-white p-6 rounded-2xl shadow-md card-hover flex flex-col">
-                    <div class="venture-mark bg-green-100 text-green-800 text-2xl" aria-hidden="true">CK</div>
-                    <h3 class="text-xl font-bold mb-1 text-green-700">CustaKey</h3>
-                    <p class="mb-2">Aundre acted as Founder/CEO of CustaKey, a venture focused on secure, innovative property access technologies.</p>
-                </div>
+                <article class="bg-white p-6 rounded-2xl shadow-md card-hover flex flex-col">
+                    <div class="venture-logo" style="--logo-width: 188px">
+                        <img src="./assets/aora-development-logo.webp" alt="" width="2048" height="748" loading="lazy" decoding="async">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-blue-700">AoRa Development</h3>
+                    <p class="mb-4">A sustainable real estate developer that combines clean energy, offsite construction, and incentive financing to improve the economics of high performance buildings.</p>
+                    <a href="https://www.aoradev.com/" target="_blank" rel="noopener noreferrer" class="mt-auto text-blue-700 hover:underline font-semibold">Visit AoRa Development</a>
+                </article>
+                <article class="bg-white p-6 rounded-2xl shadow-md card-hover flex flex-col">
+                    <div class="venture-logo" style="--logo-width: 162px">
+                        <img src="./assets/modular-midrise-logo.webp" alt="" width="2048" height="1449" loading="lazy" decoding="async">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-green-700">Modular Midrise</h3>
+                    <p class="mb-4">A factory finished kit of parts for multifamily housing. It standardizes repeatable building components for offsite production and onsite assembly, with the goal of shortening schedules, improving quality, and reducing waste.</p>
+                    <a href="https://www.modularmidrise.com/" target="_blank" rel="noopener noreferrer" class="mt-auto text-green-700 hover:underline font-semibold">Explore Modular Midrise</a>
+                </article>
+                <article class="bg-white p-6 rounded-2xl shadow-md card-hover flex flex-col">
+                    <div class="venture-logo" style="--logo-width: 208px">
+                        <img src="./assets/incentedge-logo.webp" alt="" width="1695" height="429" loading="lazy" decoding="async">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-teal-700">IncentEdge</h3>
+                    <p class="mb-4">An incentive intelligence platform that matches buildings and projects to grants, rebates, and tax credits, with source links and eligibility details. Its CityLens tool helps New York City owners assess Local Law 97 exposure and prioritize retrofits.</p>
+                    <a href="https://www.incentedge.com/" target="_blank" rel="noopener noreferrer" class="mt-auto text-teal-700 hover:underline font-semibold">Explore IncentEdge</a>
+                </article>
+                <article class="bg-white p-6 rounded-2xl shadow-md card-hover flex flex-col">
+                    <div class="venture-logo" style="--logo-width: 126px">
+                        <img src="./assets/vmix-logo.webp" alt="" width="804" height="648" loading="lazy" decoding="async">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-pink-600">VMIX.TV</h3>
+                    <p class="mb-4">Founded in 2005, VMIX is a creative media and events company producing music, sports, and entertainment content for networks and brands.</p>
+                    <a href="https://www.vmix.tv/" target="_blank" rel="noopener noreferrer" class="mt-auto text-pink-600 hover:underline font-semibold">Visit VMIX.TV</a>
+                </article>
+                <article class="bg-white p-6 rounded-2xl shadow-md card-hover flex flex-col">
+                    <div class="venture-logo" style="--logo-width: 82px">
+                        <img src="./assets/deluxe-xl-logo.webp" alt="" width="400" height="400" loading="lazy" decoding="async">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-yellow-700">Deluxe XL</h3>
+                    <p class="mb-4">A mobile entertainment and experiential marketing platform built for brand activations, live events, and national tours.</p>
+                    <a href="https://www.deluxexl.com/" target="_blank" rel="noopener noreferrer" class="mt-auto text-yellow-700 hover:underline font-semibold">Visit Deluxe XL</a>
+                </article>
+                <article class="bg-white p-6 rounded-2xl shadow-md card-hover flex flex-col">
+                    <div class="venture-logo" style="--logo-width: 182px">
+                        <img src="./assets/custakey-logo.webp" alt="" width="2048" height="1462" loading="lazy" decoding="async">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-green-700">CustaKey</h3>
+                    <p class="mb-4">A personalized key and property access venture that Aundre founded and led as CEO.</p>
+                </article>
             </div>
             <div class="mt-12">
                 <h2 class="section-title text-2xl mb-2">Select Awards & Board Memberships</h2>
