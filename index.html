@@ -1,259 +1,278 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Aundre Oldacre | Sustainability Thought Leader & Real Estate Developer</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Aundre Oldacre, Co-Founder and Managing Partner of AoRa Development, works at the intersection of sustainable real estate, offsite construction, and clean energy.">
-    <link rel="canonical" href="https://aundreoldacre.com/">
-    <meta property="og:title" content="Aundre Oldacre | Sustainable Real Estate &amp; Innovation">
-    <meta property="og:description" content="Sustainable real estate, entrepreneurship, and thought leadership.">
-    <meta property="og:image" content="https://aundreoldacre.com/assets/aundre-oldacre.webp">
-    <!-- Tailwind CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
-    <!-- Font Awesome -->
-    <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css" rel="stylesheet">
-    <style>
-        body { font-family: Inter, system-ui, -apple-system, sans-serif; background: #f8fafc;}
-        .gradient-text { background: linear-gradient(90deg,#1e293b 0,#2563eb 95%);-webkit-background-clip: text; -webkit-text-fill-color: transparent;}
-        .section-title { font-weight: 700; }
-        .tab-section.hidden { display: none; }
-        .portrait { object-position: center 35%; }
-        .venture-logo { display: flex; align-items: center; justify-content: center; height: 6.25rem; overflow: hidden; margin-bottom: .75rem; }
-        .venture-logo img { width: min(var(--logo-width), 100%); height: auto; max-width: none; }
-        :focus-visible { outline: 2px solid #2563eb !important; outline-offset: 3px; }
-        @media (max-width: 640px) {
-            .profile-nav { flex-wrap: wrap; gap: .45rem; }
-            .profile-nav .nav-items { width: 100%; gap: .3rem; justify-content: space-between; font-size: .94rem; flex-wrap: wrap; }
-            .profile-nav .nav-items > * { margin-left: 0 !important; }
-        }
-        .card-hover:hover { box-shadow: 0 4px 32px 0 rgba(37,99,235,0.1); transform: translateY(-2px); }
-        .nav-link.active, .nav-link:focus { color: #2563eb !important; }
-    </style>
-    <script defer src="./assets/navigation.js"></script>
-    <noscript><style>.tab-section.hidden { display: block !important; margin-top: 3rem; } .nav-items button { display: none; }</style></noscript>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aundre Oldacre | Innovation in the Built Environment</title>
+<meta name="description" content="Aundre Oldacre builds AI native development across acquisition, incentives, automated permitting, factory built construction and triple net zero infrastructure. Co-Founder of AoRa Development and founder of IncentEdge.">
+<link rel="canonical" href="https://aundreoldacre.com/">
+<meta property="og:title" content="Aundre Oldacre | Innovation in the Built Environment">
+<meta property="og:description" content="AI native development, from site to steel to grid.">
+<meta property="og:image" content="https://aundreoldacre.com/assets/aundre-oldacre.webp">
+<meta property="og:type" content="profile">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="./assets/site.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/brands.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/fontawesome.min.css">
+<script defer src="./assets/site.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Aundre Oldacre",
+  "url": "https://aundreoldacre.com/",
+  "image": "https://aundreoldacre.com/assets/aundre-oldacre.webp",
+  "jobTitle": "Co-Founder, AoRa Development; Founder and CEO, IncentEdge",
+  "alumniOf": [{"@type": "CollegeOrUniversity", "name": "University of Virginia"}],
+  "knowsAbout": ["Triple net zero development", "Modular construction", "Offsite construction", "Automated permitting", "BIM code compliance", "Incentive stacking", "C-PACE", "Local Law 97"],
+  "memberOf": [
+    {"@type": "Organization", "name": "Energy Improvement Corporation (EIC NY PACE)"},
+    {"@type": "Organization", "name": "Decarb Summits"},
+    {"@type": "Organization", "name": "Ember Charter School"}
+  ],
+  "sameAs": ["https://www.linkedin.com/in/aundreoldacre/", "https://www.instagram.com/deluxeonline/"]
+}
+</script>
 </head>
-<body class="text-gray-800">
-    <!-- Navbar -->
-    <nav class="bg-white shadow-md sticky top-0 z-50">
-        <div class="max-w-7xl mx-auto px-6 py-3 flex justify-between items-center profile-nav">
-            <div class="flex items-center">
-                <span class="font-extrabold text-2xl gradient-text">Aundre Oldacre</span>
-            </div>
-            <div class="space-x-8 flex items-center text-lg font-medium nav-items">
-                <button class="nav-link border-b-2 border-blue-600 text-blue-700 px-2 py-1 focus:outline-none active" data-tab="home">Home</button>
-                <button class="nav-link px-2 py-1 text-gray-700 focus:outline-none" data-tab="ventures">Ventures</button>
-                <button class="nav-link px-2 py-1 text-gray-700 focus:outline-none" data-tab="leadership">Leadership</button>
-                <button class="nav-link px-2 py-1 text-gray-700 focus:outline-none" data-tab="media">Media</button>
-                <a href="https://www.linkedin.com/in/aundreoldacre/" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600" title="LinkedIn" aria-label="Aundre Oldacre on LinkedIn"><i class="fab fa-linkedin fa-lg"></i></a>
-            </div>
-        </div>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="wordmark" href="#top">Aundre Oldacre</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#thesis">Thesis</a>
+      <a href="#journey">Journey</a>
+      <a href="#ventures">Ventures</a>
+      <a href="#recognition">Recognition</a>
+      <a href="#press" class="hide-sm">Press</a>
+      <a href="./blog/">Writing</a>
+      <a href="#life" class="hide-sm">Life</a>
+      <a href="#contact">Contact</a>
     </nav>
+  </div>
+</header>
 
-    <!-- Main Content -->
-    <main class="max-w-7xl mx-auto px-4 py-10">
-        <!-- Home Tab -->
-        <section class="tab-section" id="home">
-            <div class="flex flex-col-reverse lg:flex-row lg:items-center gap-8">
-                <div class="flex-1">
-                    <h1 class="gradient-text text-4xl md:text-5xl font-extrabold mb-4">Sustainability <span class="text-blue-700">& Innovation</span> in Real Estate</h1>
-                    <p class="text-xl mb-5 font-semibold">Aundre Oldacre is a visionary leader dedicated to transforming the built environment through sustainable, tech-enabled real estate strategies.</p>
-                    <ul class="list-disc ml-6 text-lg text-gray-700 space-y-2">
-                        <li>Co-Founder &amp; Managing Partner, <a href="#ventures" class="underline text-blue-700 font-semibold">AoRa Development</a></li>
-                        <li>Sustainability Thought Leader & Public Speaker</li>
-                        <li>Former Chair, Off-Site Construction Council, National Institute of Building Sciences</li>
-                        <li>Developing a <b>Triple Net Zero</b> (energy, waste, water) project at scale</li>
-                    </ul>
-                    <div class="mt-7 flex gap-5">
-                        <a href="mailto:aundre@aoradev.com" class="px-5 py-2 bg-blue-700 text-white font-bold rounded hover:bg-blue-900 transition"><i class="fas fa-envelope mr-2"></i>Contact</a>
-                        <a href="https://www.linkedin.com/in/aundreoldacre/" target="_blank" rel="noopener noreferrer" class="px-5 py-2 text-blue-700 border-2 border-blue-700 font-bold rounded hover:bg-blue-700 hover:text-white transition"><i class="fab fa-linkedin mr-2"></i>LinkedIn</a>
-                    </div>
-                </div>
-                <div class="flex-1 flex justify-center items-center">
-                    <img src="./assets/aundre-oldacre.webp" fetchpriority="high"
-                        alt="Aundre Oldacre Portrait" class="rounded-xl w-64 h-64 object-cover portrait border-4 border-blue-600 shadow-lg"/>
-                </div>
-            </div>
+<main id="top">
 
-            <!-- ESG / Sustainable Construction highlights -->
-            <div class="mt-12 grid md:grid-cols-2 gap-8">
-                <div class="bg-white p-7 rounded-2xl shadow-lg card-hover border-l-4 border-blue-600">
-                    <h2 class="section-title gradient-text text-2xl mb-2">Spearheading the Net Zero Revolution</h2>
-                    <p>
-                        AoRa Development leads New York's green construction movement, retrofitting and building highly sustainable, energy-efficient structures in underserved neighborhoods.
-                        <br><br>
-                        <b>Key Highlights:</b>
-                        <ul class="list-disc ml-6 mt-2 text-gray-800">
-                            <li>Retrofit focus on 2% of NYC buildings generating 50% of emissions</li>
-                            <li>Implementation of modular construction, BIM, robotics, and digital twins</li>
-                            <li>Utilization of heat pumps, solar, geothermal, battery storage, and PropTech</li>
-                            <li>Innovative financing: layered incentives (NYSERDA, PACE, IRA, Green Bonds)</li>
-                        </ul>
-                    </p>
-                </div>
-                <div class="bg-white p-7 rounded-2xl shadow-lg card-hover border-l-4 border-green-600">
-                    <h2 class="section-title gradient-text text-2xl mb-2">World’s First Triple Net Zero Project</h2>
-                    <p>
-                        Delivering the future of real estate: Aundre and AoRa are pioneering one of the first <b>Triple Net Zero</b> developments (zero energy, waste, and water), orchestrating energy, water, and waste management through a digital, PropTech-empowered infrastructure.
-                        <br>
-                        <span class="inline-flex items-center mt-2 text-blue-600 font-semibold">
-                            <i class="fas fa-lightbulb mr-2"></i>
-                            “Sustainability and profitability can coexist through innovation.”
-                        </span>
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Ventures Tab -->
-        <section id="ventures" class="tab-section hidden">
-            <h2 class="section-title my-4">Ventures &amp; Entrepreneurship</h2>
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-7">
-                <article class="bg-white p-6 rounded-2xl shadow-md card-hover flex flex-col">
-                    <div class="venture-logo" style="--logo-width: 188px">
-                        <img src="./assets/aora-development-logo.webp" alt="" width="2048" height="748" loading="lazy" decoding="async">
-                    </div>
-                    <h3 class="text-xl font-bold mb-2 text-blue-700">AoRa Development</h3>
-                    <p class="mb-4">A sustainable real estate developer that combines clean energy, offsite construction, and incentive financing to improve the economics of high performance buildings.</p>
-                    <a href="https://www.aoradev.com/" target="_blank" rel="noopener noreferrer" class="mt-auto text-blue-700 hover:underline font-semibold">Visit AoRa Development</a>
-                </article>
-                <article class="bg-white p-6 rounded-2xl shadow-md card-hover flex flex-col">
-                    <div class="venture-logo" style="--logo-width: 162px">
-                        <img src="./assets/modular-midrise-logo.webp" alt="" width="2048" height="1449" loading="lazy" decoding="async">
-                    </div>
-                    <h3 class="text-xl font-bold mb-2 text-green-700">Modular Midrise</h3>
-                    <p class="mb-4">A factory finished kit of parts for multifamily housing. It standardizes repeatable building components for offsite production and onsite assembly, with the goal of shortening schedules, improving quality, and reducing waste.</p>
-                    <a href="https://www.modularmidrise.com/" target="_blank" rel="noopener noreferrer" class="mt-auto text-green-700 hover:underline font-semibold">Explore Modular Midrise</a>
-                </article>
-                <article class="bg-white p-6 rounded-2xl shadow-md card-hover flex flex-col">
-                    <div class="venture-logo" style="--logo-width: 208px">
-                        <img src="./assets/incentedge-logo.webp" alt="" width="1695" height="429" loading="lazy" decoding="async">
-                    </div>
-                    <h3 class="text-xl font-bold mb-2 text-teal-700">IncentEdge</h3>
-                    <p class="mb-4">An incentive intelligence platform that matches buildings and projects to grants, rebates, and tax credits, with source links and eligibility details. Its CityLens tool helps New York City owners assess Local Law 97 exposure and prioritize retrofits.</p>
-                    <a href="https://www.incentedge.com/" target="_blank" rel="noopener noreferrer" class="mt-auto text-teal-700 hover:underline font-semibold">Explore IncentEdge</a>
-                </article>
-                <article class="bg-white p-6 rounded-2xl shadow-md card-hover flex flex-col">
-                    <div class="venture-logo" style="--logo-width: 126px">
-                        <img src="./assets/vmix-logo.webp" alt="" width="804" height="648" loading="lazy" decoding="async">
-                    </div>
-                    <h3 class="text-xl font-bold mb-2 text-pink-600">VMIX.TV</h3>
-                    <p class="mb-4">Founded in 2005, VMIX is a creative media and events company producing music, sports, and entertainment content for networks and brands.</p>
-                    <a href="https://www.vmix.tv/" target="_blank" rel="noopener noreferrer" class="mt-auto text-pink-600 hover:underline font-semibold">Visit VMIX.TV</a>
-                </article>
-                <article class="bg-white p-6 rounded-2xl shadow-md card-hover flex flex-col">
-                    <div class="venture-logo" style="--logo-width: 82px">
-                        <img src="./assets/deluxe-xl-logo.webp" alt="" width="400" height="400" loading="lazy" decoding="async">
-                    </div>
-                    <h3 class="text-xl font-bold mb-2 text-yellow-700">Deluxe XL</h3>
-                    <p class="mb-4">A mobile entertainment and experiential marketing platform built for brand activations, live events, and national tours.</p>
-                    <a href="https://www.deluxexl.com/" target="_blank" rel="noopener noreferrer" class="mt-auto text-yellow-700 hover:underline font-semibold">Visit Deluxe XL</a>
-                </article>
-                <article class="bg-white p-6 rounded-2xl shadow-md card-hover flex flex-col">
-                    <div class="venture-logo" style="--logo-width: 182px">
-                        <img src="./assets/custakey-logo.webp" alt="" width="2048" height="1462" loading="lazy" decoding="async">
-                    </div>
-                    <h3 class="text-xl font-bold mb-2 text-green-700">CustaKey</h3>
-                    <p class="mb-4">A personalized key and property access venture that Aundre founded and led as CEO.</p>
-                </article>
-            </div>
-            <div class="mt-12">
-                <h2 class="section-title text-2xl mb-2">Select Awards & Board Memberships</h2>
-                <ul class="pl-4 list-disc text-lg">
-                    <li>Past Chair, Off-Site Construction Council at National Institute of Building Sciences</li>
-                    <li>Board Member, Energy Improvement Corporation (EIC NY PACE)</li>
-                    <li>Member, New York Real Estate Chamber (NYREC)</li>
-                    <li>Speaker, RETCON, IMN, iGlobal Forum, and World of Modular, among others</li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- Leadership Tab -->
-        <section id="leadership" class="tab-section hidden">
-            <h2 class="section-title my-4">Leadership & Recognitions</h2>
-            <div class="md:flex md:items-start md:space-x-10">
-                <div class="md:w-1/2">
-                    <h3 class="font-bold text-lg mb-2 text-blue-700">Profile Snapshot</h3>
-                    <ul class="list-inside list-disc text-lg text-gray-800 space-y-2">
-                        <li>Studies in commercial real estate and construction finance at Cornell and Columbia</li>
-                        <li>25+ years spanning architecture, finance, and technology</li>
-                        <li>Proponent of modular, off-site, and prefabrication to increase speed and quality, lower costs</li>
-                        <li>Frequent featured speaker and panelist on sustainability, tech, and construction</li>
-                    </ul>
-                    <div class="mt-6">
-                        <a href="https://www.linkedin.com/in/aundreoldacre/" target="_blank" rel="noopener noreferrer" class="text-blue-700 font-bold underline text-lg"><i class="fab fa-linkedin mr-1"></i> LinkedIn Bio</a>
-                    </div>
-                </div>
-                <div class="md:w-1/2 mt-8 md:mt-0">
-                    <h3 class="font-bold text-lg mb-2 text-blue-700">Skills & Expertise</h3>
-                    <div class="flex flex-wrap gap-2 text-base">
-                        <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Sustainable Construction</span>
-                        <span class="bg-gray-100 text-gray-800 px-3 py-1 rounded-full">ESG Real Estate</span>
-                        <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full">Net Zero Carbon</span>
-                        <span class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full">Modular Construction</span>
-                        <span class="bg-purple-100 text-purple-700 px-3 py-1 rounded-full">BIM / Digital Twins</span>
-                        <span class="bg-pink-100 text-pink-700 px-3 py-1 rounded-full">PropTech & Automation</span>
-                        <span class="bg-gray-200 text-gray-800 px-3 py-1 rounded-full">Creative Financing</span>
-                        <span class="bg-teal-100 text-teal-700 px-3 py-1 rounded-full">Public Speaking</span>
-                    </div>
-                    <div class="mt-7">
-                        <h3 class="font-bold text-lg mb-2 text-blue-700">Featured Achievement</h3>
-                        <p class="mb-2">Winner, NYC Department of Buildings’ “Hack the Building Code” for innovating automated permit/code check software—reducing approval time by 80%.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="max-w-2xl mx-auto mt-10">
-                <div class="bg-white rounded-2xl shadow-xl p-6 card-hover">
-                    <h3 class="font-bold text-xl mb-2 text-blue-700">Testimonial</h3>
-                    <blockquote class="italic text-gray-700 border-l-4 border-blue-500 pl-5">
-                        “Aundre is the consummate professional, expert in his field, focused and exceptionally dedicated. He is a leader and a role model—committed to making a significant contribution to sustainability and community.”
-                        <div class="mt-2 font-semibold text-base text-right">- Andrea Holmes Thompkins</div>
-                    </blockquote>
-                </div>
-            </div>
-        </section>
-
-        <!-- Media Tab -->
-        <section id="media" class="tab-section hidden">
-            <h2 class="section-title my-4">Media, Talks & Thought Leadership</h2>
-            <div class="grid md:grid-cols-2 gap-10">
-                <div>
-                    <h3 class="font-bold text-lg text-blue-700 mb-1">Triple Net Zero: The Future of Smart Building</h3>
-                    <p class="mb-3">RETCON Conference – Showcasing AoRa’s proposed large-scale triple net zero (energy, water, waste) smart building.</p>
-                    <a href="https://retconference.com/videos/2025/#:~:text=Triple%20Net%20Zero%3A%20The%20Future%20of%20Smart%20Building" target="_blank" rel="noopener noreferrer" class="inline-block px-4 py-2 rounded bg-blue-700 text-white font-bold hover:bg-blue-900">Find the talk in the RETCON video archive</a>
-                </div>
-                <div>
-                    <h3 class="font-bold text-lg text-blue-700 mb-1">Selected Appearances</h3>
-                    <ul class="list-disc pl-6 text-base">
-                        <li>Speaker at RETCON, IMN, World of Modular, iGlobal Forum</li>
-                        <li>Panelist: Commercial Observer, NYC Decarbonization Summits</li>
-                        <li><a class="text-blue-700 underline" href="https://www.linkedin.com/posts/aundreoldacre_decarbonization-sustainableconstruction-activity-7300915843851325440-ksML/" target="_blank" rel="noopener noreferrer">NYC Triple Net Zero Building Feature (LinkedIn)</a></li>
-                        <li>Featured in UVA #SustainabilitySpotlight, 2024</li>
-                        <li>Press: Coverage on AoRa’s mission, strategy, and projects in sustainability</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="mt-10 max-w-2xl mx-auto text-center">
-                <p class="font-semibold text-lg mb-3">Looking for a keynote speaker or sustainability advisor?</p>
-                <a href="mailto:aundre@aoradev.com" class="px-6 py-3 bg-blue-700 text-white rounded font-bold inline-block hover:bg-blue-900 transition"><i class="fas fa-microphone mr-1"></i> Book Aundre for Speaking</a>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="bg-gray-50 border-t py-5 mt-20">
-        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center px-4">
-            <div class="mb-3 md:mb-0 text-gray-700">
-                &copy; 2026 Aundre Oldacre. All rights reserved.
-            </div>
-            <div class="flex gap-7 text-gray-500">
-                <a href="https://www.linkedin.com/in/aundreoldacre/" target="_blank" rel="noopener noreferrer" aria-label="Aundre Oldacre on LinkedIn" class="hover:text-blue-600"><i class="fab fa-linkedin fa-xl"></i></a>
-                <a href="mailto:aundre@aoradev.com" aria-label="Email Aundre Oldacre" class="hover:text-blue-600"><i class="fas fa-envelope fa-xl"></i></a>
-                <a href="https://www.vmix.tv/" target="_blank" rel="noopener noreferrer" aria-label="VMIX website" class="hover:text-pink-600"><i class="fas fa-broadcast-tower fa-xl"></i></a>
-            </div>
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <h1>Aundre<br>Oldacre</h1>
+        <p class="role">Building the built environment the way software gets built: faster, cheaper, cleaner, and on purpose.</p>
+        <p class="lede">I develop housing and infrastructure that run on triple net zero energy, water and waste, and I build the AI tools that make those projects pencil. AoRa Development, Modular Midrise and IncentEdge are three parts of one system.</p>
+        <div class="actions">
+          <a class="btn solid" data-mail data-subject="Introduction via aundreoldacre.com" href="#contact">Email Aundre</a>
+          <a class="btn" href="#thesis">See how the system works</a>
         </div>
-    </footer>
+      </div>
+      <img class="portrait" src="./assets/aundre-oldacre.webp" alt="Portrait of Aundre Oldacre" fetchpriority="high">
+    </div>
+
+    <div class="proof">
+      <div><strong>Chair, 2021 to 2023</strong>Off-Site Construction Council, National Institute of Building Sciences</div>
+      <div><strong>Winner, 2021</strong>NYC Department of Buildings "Hack the Building Code" Innovation Challenge</div>
+      <div><strong>Nominee, 2025</strong>Energy New York Awards (ENYA), New York Energy Consumers Council</div>
+      <div><strong>Board member</strong>EIC NY PACE, Decarb Summits and Ember Charter School</div>
+    </div>
+  </div>
+</section>
+
+<section id="thesis" class="blueprint">
+  <div class="wrap">
+    <h2>AI native development, from site to steel to grid</h2>
+    <p class="lede">Most real estate still moves at the speed of email and PDFs. I am wiring every step of the development process into one pipeline, so a project that could not pencil last year can close this year.</p>
+    <ol class="pipeline">
+      <li><h3>Scout and acquire</h3><p>AI screening of value add, retrofit and ground up sites, ranked by what the full incentive stack makes possible.</p></li>
+      <li><h3>Underwrite</h3><p>Cheapest capital first. Every grant, credit and PACE dollar is modeled before LP equity is sized.</p></li>
+      <li><h3>Stack incentives</h3><p>Federal, state, utility and local programs matched, sourced and tracked to compliance.</p><span class="live">Live in IncentEdge and CityLens</span></li>
+      <li><h3>Permit automatically</h3><p>BIM models checked against code before they are filed. The idea won the 2021 DOB challenge and became DOB guidance in 2026.</p></li>
+      <li><h3>Build in a factory</h3><p>A robotic kit of parts for midrise buildings, finished offsite and assembled in weeks.</p></li>
+      <li><h3>Operate at triple net zero</h3><p>Energy, water and waste closed on site, managed as infrastructure and measured continuously.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="journey" class="blueprint" style="padding-top:24px">
+  <div class="wrap">
+    <h2>The path here</h2>
+    <p class="lede">Finance taught me capital. Media taught me speed. Brooklyn brownstones taught me buildings. Everything since has been combining the three.</p>
+    <ol class="timeline">
+      <li><span class="yr">1994 to 1998</span><div><h3>University of Virginia</h3><p>Ran the 400 and 800 meters for Virginia Track and Field and earned my bachelor's degree. Track is still how I think about execution: the clock does not negotiate.</p></div></li>
+      <li><span class="yr">1998 to 2006</span><div><h3>Morgan Stanley and Credit Suisse</h3><p>Structured finance and government treasuries on Wall Street. Where I learned how capital is priced, stacked and protected.</p></div></li>
+      <li><span class="yr">Early 2000s</span><div><h3>Brooklyn brownstones</h3><p>Bought and renovated my first homes in Brooklyn and became a multifamily owner operator. Two decades later I still own and run buildings, which keeps every theory honest.</p></div></li>
+      <li><span class="yr">2005</span><div><h3>Founded VMIX and became DJ Deluxe</h3><p>Pioneered the video remix and was the first to perform one on a national television show, with mixes airing on BET and MTV and at the Vibe Awards. VMIX grew into a full production and events company for networks and brands.</p></div></li>
+      <li><span class="yr">2018</span><div><h3>Co-founded AoRa Development</h3><p>An MWBE certified developer of transit oriented, triple net zero housing in New York. Studied real estate development and construction finance at Cornell and Columbia to sharpen the craft.</p></div></li>
+      <li><span class="yr">2021</span><div><h3>Chair of the NIBS Off-Site Construction Council and DOB challenge winner</h3><p>Led the national council for modular and offsite construction, and with Future Insight won the NYC Department of Buildings challenge for 3D automated permitting.</p></div></li>
+      <li><span class="yr">2022</span><div><h3>EIC NY PACE board</h3><p>Joined the board of the Energy Improvement Corporation, the statewide C-PACE financing program, and now chair its Finance Committee.</p></div></li>
+      <li><span class="yr">2024</span><div><h3>Founded IncentEdge</h3><p>Built an AI incentive intelligence platform, including CityLens for Local Law 97, without a coding background and on a lean budget.</p></div></li>
+      <li><span class="yr">2026</span><div><h3>Modular Midrise and infrastructure</h3><p>Designing triple net zero for the Mount Vernon project made it clear that the same water, waste and energy systems work at district scale. That is now taking us into data center and district energy campuses, and into Modular Midrise, our robotic factory venture.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="ventures">
+  <div class="wrap">
+    <h2>Ventures</h2>
+    <p class="lede">Each company does one job in the pipeline. Together they let a project move from site search to occupancy with fewer handoffs, less equity and a smaller footprint.</p>
+
+    <div class="v-group">
+      <h3>Develop</h3>
+      <div class="v-list">
+        <article class="venture">
+          <img class="logo" src="./assets/aora-development-logo.webp" alt="AoRa Development" loading="lazy">
+          <p>Transit oriented, triple net zero development in New York that uses incentive stacking and offsite construction to reduce the equity a project needs.</p>
+          <div class="links"><a href="https://www.aoradev.com/" target="_blank" rel="noopener">aoradev.com</a></div>
+        </article>
+        <article class="venture">
+          <img class="logo" src="./assets/modular-midrise-logo.webp" alt="Modular Midrise" loading="lazy">
+          <p>A robotic, factory finished kit of parts for midrise multifamily buildings, built with Garrison Architects, Arup and a team of factory veterans.</p>
+          <div class="links"><a href="https://www.modularmidrise.com/" target="_blank" rel="noopener">modularmidrise.com</a><a href="https://www.instagram.com/bestinoffsite/" target="_blank" rel="noopener" aria-label="Best in Offsite on Instagram"><i class="fa-brands fa-instagram"></i> @bestinoffsite</a></div>
+        </article>
+      </div>
+    </div>
+
+    <div class="v-group">
+      <h3>Intelligence</h3>
+      <div class="v-list">
+        <article class="venture">
+          <img class="logo" src="./assets/incentedge-logo.webp" alt="IncentEdge" loading="lazy">
+          <p>Finds, finances and tracks the energy incentives a building qualifies for, with a source and verification date on every dollar. CityLens shows New York owners their Local Law 97 exposure.</p>
+          <div class="links"><a href="https://www.incentedge.com/" target="_blank" rel="noopener">incentedge.com</a></div>
+        </article>
+        <article class="venture">
+          <h3 style="margin-bottom:14px">Infrastructure</h3>
+          <p>Sustainable data center and district energy campuses that pair compute with shared energy, water and waste systems, so the host community gets heat, power and tax base instead of load.</p>
+          <div class="links"><a data-mail data-subject="Infrastructure partnership" href="#contact">Discuss a partnership</a></div>
+        </article>
+      </div>
+    </div>
+
+    <div class="v-group">
+      <h3>Media and earlier ventures</h3>
+      <div class="v-list">
+        <article class="venture">
+          <img class="logo" src="./assets/vmix-logo.webp" alt="VMIX" loading="lazy">
+          <p>Founded in 2005. The creative media and events company behind the DJ Deluxe video remixes, producing music, sports and entertainment content for networks and brands.</p>
+          <div class="links"><a href="https://www.vmix.tv/" target="_blank" rel="noopener">vmix.tv</a><a href="https://thisishowwerock.com/" target="_blank" rel="noopener">Watch the work on thisishowwerock.com</a></div>
+        </article>
+        <article class="venture">
+          <img class="logo" src="./assets/deluxe-xl-logo.webp" alt="Deluxe XL" loading="lazy">
+          <p>A mobile entertainment and experiential marketing platform built on an International CXT, for brand activations, live events and tours.</p>
+          <div class="links"><a href="https://www.deluxexl.com/" target="_blank" rel="noopener">deluxexl.com</a></div>
+        </article>
+        <article class="venture">
+          <img class="logo" src="./assets/custakey-logo.webp" alt="CustaKey" loading="lazy">
+          <p>A personalized key and property access venture that I founded and led as CEO.</p>
+          <div class="links"><a href="https://custakey.com/" target="_blank" rel="noopener">custakey.com</a></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="recognition" style="background:#fff">
+  <div class="wrap">
+    <h2>Recognition and service</h2>
+    <p class="lede">Every item links to the organization that made it, so you can check it yourself.</p>
+    <ul class="rec">
+      <li><span class="yr">2026</span><div><strong>DOB Buildings Bulletin 2026-003</strong>NYC now permits pre filing BIM code compliance software, the approach behind our 2021 winning entry. <span class="src"><a href="https://www.nyc.gov/assets/buildings/bldgs_bulletins/bb_2026-003.pdf" target="_blank" rel="noopener">Read the bulletin</a></span></div></li>
+      <li><span class="yr">2025</span><div><strong>Nominee, Energy New York Awards</strong>Visionary and Sustainability, presented by the New York Energy Consumers Council. <span class="src"><a href="https://www.nyecc.com/energy-new-york-awards-2025" target="_blank" rel="noopener">NYECC</a></span></div></li>
+      <li><span class="yr">2025</span><div><strong>Diversity in Construction Ambassador</strong>New York Build 2025. <span class="src"><a href="https://www.newyorkbuildexpo.com/diversity-in-construction-ambassadors/aundre-oldacre-managing-partner-aora-development" target="_blank" rel="noopener">New York Build</a></span></div></li>
+      <li><span class="yr">2025</span><div><strong>Marquis Who's Who</strong>Selected for contributions to management and leadership. <span class="src"><a href="https://www.24-7pressrelease.com/press-release/519077/aundre-oldacre-recognized-for-contributions-to-the-field-of-management" target="_blank" rel="noopener">Announcement</a></span></div></li>
+      <li><span class="yr">2022 to now</span><div><strong>Board member, Energy Improvement Corporation (EIC NY PACE)</strong>Chair of the Finance Committee since 2024.</div></li>
+      <li><span class="yr">Current</span><div><strong>Board member, Decarb Summits</strong>New York's building decarbonization summit series.</div></li>
+      <li><span class="yr">Current</span><div><strong>Board member, Ember Charter School</strong>Brooklyn.</div></li>
+      <li><span class="yr">2021 to 2023</span><div><strong>Chair, Off-Site Construction Council</strong>National Institute of Building Sciences. <span class="src"><a href="https://drupal.nibs.org/blog/nibs-board-directors-and-councils-announce-2021-2022-leadership" target="_blank" rel="noopener">NIBS announcement</a> and <a href="https://nibs.org/wp-content/uploads/2025/04/NIBS_AnnualReport_2022-1.pdf" target="_blank" rel="noopener">2022 Annual Report to the President</a></span></div></li>
+      <li><span class="yr">2021</span><div><strong>Winner, Hack the Building Code Innovation Challenge</strong>NYC Department of Buildings, with Future Insight, for a 3D automated permitting platform. <span class="src"><a href="https://home4.nyc.gov/site/buildings/dob/pr-innovation-challenge-winners-2021.page" target="_blank" rel="noopener">DOB press release</a></span></div></li>
+      <li><span class="yr">Member</span><div><strong>New York Real Estate Chamber</strong>Speaker at RETCON, IMN, iGlobal Forum, World of Modular, Commercial Observer and Decarb Summits.</div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="press">
+  <div class="wrap">
+    <h2>In the press</h2>
+    <div class="press">
+      <a class="feature" href="https://www.modular.org/2025/12/31/aora-development-aims-for-new-yorks-first-triple-net-zero-building-using-modular-methods/" target="_blank" rel="noopener">
+        <span class="outlet">Modular Building Institute</span>
+        <span class="yr">2025</span>
+        <h3>AoRa Development aims for New York's first triple net zero building using modular methods</h3>
+      </a>
+      <a href="https://home4.nyc.gov/site/buildings/dob/pr-innovation-challenge-winners-2021.page" target="_blank" rel="noopener">
+        <span class="outlet">NYC Department of Buildings</span>
+        <span class="yr">2021</span>
+        <h3>DOB announces winners of the Hack the Building Code challenge</h3>
+      </a>
+      <a href="https://www.enr.com/articles/53519-january-2022-on-the-scene-new-york" target="_blank" rel="noopener">
+        <span class="outlet">Engineering News-Record</span>
+        <span class="yr">2022</span>
+        <h3>On the Scene, New York: the Hack the Building Code winners</h3>
+      </a>
+      <a href="https://retconference.com/videos/2025/#:~:text=Triple%20Net%20Zero%3A%20The%20Future%20of%20Smart%20Building" target="_blank" rel="noopener">
+        <span class="outlet">RETCON talk</span>
+        <span class="yr">2025</span>
+        <h3>Triple Net Zero: The Future of Smart Building</h3>
+      </a>
+      <a href="https://nibs.org/wp-content/uploads/2025/04/NIBS_AnnualReport_2022-1.pdf" target="_blank" rel="noopener">
+        <span class="outlet">National Institute of Building Sciences</span>
+        <span class="yr">2022</span>
+        <h3>Annual Report to the President of the United States</h3>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="writing" style="background:#fff">
+  <div class="wrap two-col">
+    <div>
+      <h2>Writing</h2>
+      <p class="lede">Notes on permitting, capital and triple net zero infrastructure, written from inside the deals.</p>
+      <a class="btn" href="./blog/">Read the blog</a>
+    </div>
+    <ul class="posts">
+      <li><a href="./blog/dob-made-it-policy.html"><time datetime="2026-12-09">December 9, 2026</time><h3>We won a hackathon in 2021. In 2026, the city made it policy.</h3></a></li>
+    </ul>
+  </div>
+</section>
+
+<section id="life">
+  <div class="wrap">
+    <h2>Off the clock</h2>
+    <p class="lede">Track at Virginia, soccer since grade school, basketball every chance I get, and a long stretch behind the turntables as DJ Deluxe. The people in these photos are the reason any of the rest matters.</p>
+    <div class="gallery">
+      <figure><img src="./assets/gallery/uva-track-family-jmu.webp" alt="Aundre in a Virginia Track and Field shirt with family in the stands at a JMU track meet" loading="lazy"><figcaption>With family at a JMU meet, running for Virginia.</figcaption></figure>
+      <figure><img src="./assets/gallery/zipline.webp" alt="Aundre hanging upside down from a zipline over a forest canopy" loading="lazy"><figcaption>Upside down on a zipline. Same approach as most deals.</figcaption></figure>
+    </div>
+    <p class="muted" style="margin-top:12px">More on Instagram at <a href="https://www.instagram.com/deluxeonline/" target="_blank" rel="noopener">@deluxeonline</a>.</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Work with me</h2>
+    <p class="lede">Co-GP and capital partners, municipalities and utilities planning district scale infrastructure, and event organizers looking for a speaker on triple net zero, modular construction or AI in real estate.</p>
+    <div class="actions" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px">
+      <a class="btn solid" data-mail data-subject="Partnership inquiry" href="#contact">Email Aundre</a>
+      <a class="btn" data-mail data-subject="Speaking request" href="#contact">Book a talk</a>
+      <a class="btn" href="https://www.linkedin.com/in/aundreoldacre/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Aundre Oldacre</span>
+    <div class="social">
+      <a href="https://www.linkedin.com/in/aundreoldacre/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="https://www.instagram.com/deluxeonline/" target="_blank" rel="noopener" aria-label="Instagram @deluxeonline"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://www.instagram.com/bestinoffsite/" target="_blank" rel="noopener">@bestinoffsite</a>
+      <a data-mail href="#contact">Email</a>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
-
