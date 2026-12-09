@@ -1,194 +1,238 @@
 <!DOCTYPE html>
-<html lang="en-US">
+<html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
-<meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Aundre Oldacre</title>
-<meta name="author" content="Aundre Oldacre"/>
-<meta property="og:url" content="https://aundreoldacre.com/"/>
-<meta property="og:site_name" content="Aundre Oldacre"/>
-<meta property="og:title" content="Aundre Oldacre"/>
-<meta property="og:type" content="website"/>
-<meta property="og:image" content="https://img1.wsimg.com/isteam/getty/1399553173"/>
-<meta property="og:locale" content="en_US"/>
-<meta name="twitter:card" content="summary"/>
-<meta name="twitter:title" content="Aundre Oldacre"/>
-<meta name="twitter:description" content="Building Dreams, Creating Communities"/>
-<meta name="twitter:image" content="https://img1.wsimg.com/isteam/getty/1399553173"/>
-<meta name="theme-color" content="#1a1a1a"/>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Source+Sans+Pro:ital,wght@0,300;0,400;0,600;1,300&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --ink:#1a1a1a;
-    --paper:#faf9f7;
-    --line:rgba(255,255,255,.35);
-  }
-  *,*::before,*::after{box-sizing:border-box}
-  html,body{margin:0;padding:0}
-  body{
-    font-family:'Source Sans Pro',sans-serif;
-    color:var(--paper);
-    background:var(--ink);
-    min-height:100vh;
-  }
-  .hero{
-    position:relative;
-    min-height:100vh;
-    display:flex;
-    flex-direction:column;
-    background:
-      linear-gradient(180deg, rgba(10,10,10,.55) 0%, rgba(10,10,10,.35) 40%, rgba(10,10,10,.75) 100%),
-      url('https://img1.wsimg.com/isteam/getty/1399553173/:/rs=w:1535,m') center/cover no-repeat;
-  }
-  header{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:28px clamp(20px,5vw,64px);
-  }
-  .brand{
-    font-family:'Montserrat',sans-serif;
-    font-weight:700;
-    letter-spacing:.08em;
-    text-transform:uppercase;
-    font-size:14px;
-  }
-  nav a{
-    color:var(--paper);
-    text-decoration:none;
-    font-family:'Montserrat',sans-serif;
-    font-weight:600;
-    font-size:13px;
-    letter-spacing:.06em;
-    text-transform:uppercase;
-    border:1px solid var(--line);
-    padding:10px 20px;
-    border-radius:2px;
-    transition:background .2s ease;
-  }
-  nav a:hover{background:rgba(255,255,255,.1)}
-  main{
-    flex:1;
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-    justify-content:center;
-    text-align:center;
-    padding:40px 20px 80px;
-  }
-  h1{
-    font-family:'Playfair Display',serif;
-    font-weight:900;
-    font-size:clamp(2.5rem,7vw,5rem);
-    margin:0 0 18px;
-    line-height:1.05;
-  }
-  .tagline{
-    font-family:'Source Sans Pro',sans-serif;
-    font-style:italic;
-    font-weight:300;
-    font-size:clamp(1.1rem,2.2vw,1.5rem);
-    letter-spacing:.02em;
-    margin:0 0 46px;
-    color:rgba(250,249,247,.9);
-  }
-  #contact{
-    width:100%;
-    max-width:520px;
-    text-align:left;
-    background:rgba(255,255,255,.06);
-    border:1px solid var(--line);
-    border-radius:6px;
-    padding:clamp(24px,4vw,40px);
-    backdrop-filter:blur(2px);
-  }
-  #contact h2{
-    font-family:'Montserrat',sans-serif;
-    font-weight:700;
-    font-size:1.05rem;
-    letter-spacing:.04em;
-    text-transform:uppercase;
-    margin:0 0 6px;
-  }
-  #contact p.lede{
-    margin:0 0 22px;
-    color:rgba(250,249,247,.75);
-    font-size:.95rem;
-  }
-  label{
-    display:block;
-    font-size:.8rem;
-    letter-spacing:.04em;
-    text-transform:uppercase;
-    margin:0 0 6px;
-    color:rgba(250,249,247,.8);
-  }
-  input,textarea{
-    width:100%;
-    font-family:inherit;
-    font-size:1rem;
-    padding:.65em .75em;
-    margin:0 0 18px;
-    background:rgba(255,255,255,.92);
-    color:#1a1a1a;
-    border:none;
-    border-radius:3px;
-  }
-  textarea{min-height:110px;resize:vertical}
-  button{
-    font-family:'Montserrat',sans-serif;
-    font-weight:700;
-    letter-spacing:.05em;
-    text-transform:uppercase;
-    font-size:.85rem;
-    background:var(--paper);
-    color:var(--ink);
-    border:none;
-    border-radius:3px;
-    padding:.9em 2em;
-    cursor:pointer;
-    transition:opacity .2s ease;
-  }
-  button:hover{opacity:.85}
-  footer{
-    text-align:center;
-    font-size:.75rem;
-    color:rgba(250,249,247,.55);
-    padding:20px;
-  }
-  footer a{color:inherit}
-</style>
+    <meta charset="UTF-8">
+    <title>Aundre Oldacre | Sustainability Thought Leader & Real Estate Developer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aundre Oldacre, Co-Founder and Managing Partner of AoRa Development, works at the intersection of sustainable real estate, offsite construction, and clean energy.">
+    <link rel="canonical" href="https://aundreoldacre.com/">
+    <meta property="og:title" content="Aundre Oldacre | Sustainable Real Estate &amp; Innovation">
+    <meta property="og:description" content="Sustainable real estate, entrepreneurship, and thought leadership.">
+    <meta property="og:image" content="https://aundreoldacre.com/assets/aundre-oldacre.webp">
+    <!-- Tailwind CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css" rel="stylesheet">
+    <style>
+        body { font-family: Inter, system-ui, -apple-system, sans-serif; background: #f8fafc;}
+        .gradient-text { background: linear-gradient(90deg,#1e293b 0,#2563eb 95%);-webkit-background-clip: text; -webkit-text-fill-color: transparent;}
+        .section-title { font-weight: 700; }
+        .tab-section.hidden { display: none; }
+        .portrait { object-position: center 35%; }
+        .venture-mark { display: grid; place-items: center; width: 6rem; height: 6rem; margin: 0 auto .5rem; border-radius: 1rem; font-weight: 800; }
+        :focus-visible { outline: 2px solid #2563eb !important; outline-offset: 3px; }
+        @media (max-width: 640px) {
+            .profile-nav { flex-wrap: wrap; gap: .45rem; }
+            .profile-nav .nav-items { width: 100%; gap: .3rem; justify-content: space-between; font-size: .94rem; flex-wrap: wrap; }
+            .profile-nav .nav-items > * { margin-left: 0 !important; }
+        }
+        .card-hover:hover { box-shadow: 0 4px 32px 0 rgba(37,99,235,0.1); transform: translateY(-2px); }
+        .nav-link.active, .nav-link:focus { color: #2563eb !important; }
+    </style>
+    <script defer src="./assets/navigation.js"></script>
+    <noscript><style>.tab-section.hidden { display: block !important; margin-top: 3rem; } .nav-items button { display: none; }</style></noscript>
 </head>
-<body>
-<div class="hero">
-  <header>
-    <div class="brand">Aundre Oldacre</div>
-    <nav><a href="mailto:videomixer@gmail.com">Contact</a></nav>
-  </header>
-  <main>
-    <h1>Aundre Oldacre</h1>
-    <p class="tagline">Building Dreams, Creating Communities</p>
+<body class="text-gray-800">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-3 flex justify-between items-center profile-nav">
+            <div class="flex items-center">
+                <span class="font-extrabold text-2xl gradient-text">Aundre Oldacre</span>
+            </div>
+            <div class="space-x-8 flex items-center text-lg font-medium nav-items">
+                <button class="nav-link border-b-2 border-blue-600 text-blue-700 px-2 py-1 focus:outline-none active" data-tab="home">Home</button>
+                <button class="nav-link px-2 py-1 text-gray-700 focus:outline-none" data-tab="ventures">Ventures</button>
+                <button class="nav-link px-2 py-1 text-gray-700 focus:outline-none" data-tab="leadership">Leadership</button>
+                <button class="nav-link px-2 py-1 text-gray-700 focus:outline-none" data-tab="media">Media</button>
+                <a href="https://www.linkedin.com/in/aundreoldacre/" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600" title="LinkedIn" aria-label="Aundre Oldacre on LinkedIn"><i class="fab fa-linkedin fa-lg"></i></a>
+            </div>
+        </div>
+    </nav>
 
-    <section id="contact">
-      <h2>Get in Touch</h2>
-      <p class="lede">Drop a line below — it opens directly in your email client.</p>
-      <form action="mailto:videomixer@gmail.com" method="post" enctype="text/plain">
-        <label for="name">Name</label>
-        <input id="name" name="name" type="text" autocomplete="name"/>
-        <label for="email">Email*</label>
-        <input id="email" name="email" type="email" required autocomplete="email"/>
-        <label for="message">Message</label>
-        <textarea id="message" name="message"></textarea>
-        <button type="submit">Send</button>
-      </form>
-    </section>
-  </main>
-  <footer>
-    &copy; 2026 Aundre Oldacre &middot; All Rights Reserved.
-  </footer>
-</div>
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 py-10">
+        <!-- Home Tab -->
+        <section class="tab-section" id="home">
+            <div class="flex flex-col-reverse lg:flex-row lg:items-center gap-8">
+                <div class="flex-1">
+                    <h1 class="gradient-text text-4xl md:text-5xl font-extrabold mb-4">Sustainability <span class="text-blue-700">& Innovation</span> in Real Estate</h1>
+                    <p class="text-xl mb-5 font-semibold">Aundre Oldacre is a visionary leader dedicated to transforming the built environment through sustainable, tech-enabled real estate strategies.</p>
+                    <ul class="list-disc ml-6 text-lg text-gray-700 space-y-2">
+                        <li>Co-Founder &amp; Managing Partner, <a href="#ventures" class="underline text-blue-700 font-semibold">AoRa Development</a></li>
+                        <li>Sustainability Thought Leader & Public Speaker</li>
+                        <li>Former Chair, Off-Site Construction Council, National Institute of Building Sciences</li>
+                        <li>Developing a <b>Triple Net Zero</b> (energy, waste, water) project at scale</li>
+                    </ul>
+                    <div class="mt-7 flex gap-5">
+                        <a href="mailto:aundre@aoradev.com" class="px-5 py-2 bg-blue-700 text-white font-bold rounded hover:bg-blue-900 transition"><i class="fas fa-envelope mr-2"></i>Contact</a>
+                        <a href="https://www.linkedin.com/in/aundreoldacre/" target="_blank" rel="noopener noreferrer" class="px-5 py-2 text-blue-700 border-2 border-blue-700 font-bold rounded hover:bg-blue-700 hover:text-white transition"><i class="fab fa-linkedin mr-2"></i>LinkedIn</a>
+                    </div>
+                </div>
+                <div class="flex-1 flex justify-center items-center">
+                    <img src="./assets/aundre-oldacre.webp" fetchpriority="high"
+                        alt="Aundre Oldacre Portrait" class="rounded-xl w-64 h-64 object-cover portrait border-4 border-blue-600 shadow-lg"/>
+                </div>
+            </div>
+
+            <!-- ESG / Sustainable Construction highlights -->
+            <div class="mt-12 grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-7 rounded-2xl shadow-lg card-hover border-l-4 border-blue-600">
+                    <h2 class="section-title gradient-text text-2xl mb-2">Spearheading the Net Zero Revolution</h2>
+                    <p>
+                        AoRa Development leads New York's green construction movement, retrofitting and building highly sustainable, energy-efficient structures in underserved neighborhoods.
+                        <br><br>
+                        <b>Key Highlights:</b>
+                        <ul class="list-disc ml-6 mt-2 text-gray-800">
+                            <li>Retrofit focus on 2% of NYC buildings generating 50% of emissions</li>
+                            <li>Implementation of modular construction, BIM, robotics, and digital twins</li>
+                            <li>Utilization of heat pumps, solar, geothermal, battery storage, and PropTech</li>
+                            <li>Innovative financing: layered incentives (NYSERDA, PACE, IRA, Green Bonds)</li>
+                        </ul>
+                    </p>
+                </div>
+                <div class="bg-white p-7 rounded-2xl shadow-lg card-hover border-l-4 border-green-600">
+                    <h2 class="section-title gradient-text text-2xl mb-2">World’s First Triple Net Zero Project</h2>
+                    <p>
+                        Delivering the future of real estate: Aundre and AoRa are pioneering one of the first <b>Triple Net Zero</b> developments (zero energy, waste, and water), orchestrating energy, water, and waste management through a digital, PropTech-empowered infrastructure.
+                        <br>
+                        <span class="inline-flex items-center mt-2 text-blue-600 font-semibold">
+                            <i class="fas fa-lightbulb mr-2"></i>
+                            “Sustainability and profitability can coexist through innovation.”
+                        </span>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ventures Tab -->
+        <section id="ventures" class="tab-section hidden">
+            <h2 class="section-title my-4">Ventures & Entrepreneurship</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-7">
+                <!-- AoRa Development -->
+                <div class="bg-white p-6 rounded-2xl shadow-md card-hover flex flex-col">
+                    <div class="venture-mark bg-blue-100 text-blue-800 text-2xl" aria-hidden="true">AoRa</div>
+                    <h3 class="text-xl font-bold mb-1 text-blue-700">AoRa Development</h3>
+                    <p class="mb-2">ESG-led sustainable real estate developer: transforming NYC’s built environment through clean energy, off-site construction, and innovative finance. <a href="mailto:aundre@aoradev.com" class="text-blue-700 underline">Contact</a>.</p>
+                    <a href="https://www.aoradev.com/" target="_blank" rel="noopener noreferrer" class="mt-auto text-blue-600 hover:underline font-semibold">Visit AoRa Development</a>
+                </div>
+                <!-- VMIX.TV -->
+                <div class="bg-white p-6 rounded-2xl shadow-md card-hover flex flex-col">
+                    <img src="./assets/vmix-logo.webp" alt="VMIX" class="w-24 h-24 object-contain mx-auto mb-2" />
+                    <h3 class="text-xl font-bold mb-1 text-pink-600">VMIX.TV</h3>
+                    <p class="mb-2">Founded in 2005, VMIX is a creative media & events company delivering music, sports, and entertainment content for major networks and brands around the globe.</p>
+                    <a href="https://www.vmix.tv/" target="_blank" rel="noopener noreferrer" class="mt-auto text-pink-600 hover:underline font-semibold"><i class="fas fa-external-link-alt mr-1"></i>VMIX.TV</a>
+                </div>
+                <!-- Deluxe XL -->
+                <div class="bg-white p-6 rounded-2xl shadow-md card-hover flex flex-col">
+                    <div class="venture-mark bg-yellow-100 text-yellow-800 text-2xl" aria-hidden="true">DXL</div>
+                    <h3 class="text-xl font-bold mb-1 text-yellow-600">Deluxe XL</h3>
+                    <p class="mb-2">Innovative mobile entertainment platform—a state-of-the-art events and experiential marketing vehicle for national tours and major brands.</p>
+                    <a href="https://www.deluxexl.com/" target="_blank" rel="noopener noreferrer" class="mt-auto text-yellow-700 hover:underline font-semibold"><i class="fas fa-external-link-alt mr-1"></i>DeluxeXL.com</a>
+                </div>
+                <!-- CustaKey -->
+                <div class="bg-white p-6 rounded-2xl shadow-md card-hover flex flex-col">
+                    <div class="venture-mark bg-green-100 text-green-800 text-2xl" aria-hidden="true">CK</div>
+                    <h3 class="text-xl font-bold mb-1 text-green-700">CustaKey</h3>
+                    <p class="mb-2">Aundre acted as Founder/CEO of CustaKey, a venture focused on secure, innovative property access technologies.</p>
+                </div>
+            </div>
+            <div class="mt-12">
+                <h2 class="section-title text-2xl mb-2">Select Awards & Board Memberships</h2>
+                <ul class="pl-4 list-disc text-lg">
+                    <li>Past Chair, Off-Site Construction Council at National Institute of Building Sciences</li>
+                    <li>Board Member, Energy Improvement Corporation (EIC NY PACE)</li>
+                    <li>Member, New York Real Estate Chamber (NYREC)</li>
+                    <li>Speaker, RETCON, IMN, iGlobal Forum, and World of Modular, among others</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Leadership Tab -->
+        <section id="leadership" class="tab-section hidden">
+            <h2 class="section-title my-4">Leadership & Recognitions</h2>
+            <div class="md:flex md:items-start md:space-x-10">
+                <div class="md:w-1/2">
+                    <h3 class="font-bold text-lg mb-2 text-blue-700">Profile Snapshot</h3>
+                    <ul class="list-inside list-disc text-lg text-gray-800 space-y-2">
+                        <li>Studies in commercial real estate and construction finance at Cornell and Columbia</li>
+                        <li>25+ years spanning architecture, finance, and technology</li>
+                        <li>Proponent of modular, off-site, and prefabrication to increase speed and quality, lower costs</li>
+                        <li>Frequent featured speaker and panelist on sustainability, tech, and construction</li>
+                    </ul>
+                    <div class="mt-6">
+                        <a href="https://www.linkedin.com/in/aundreoldacre/" target="_blank" rel="noopener noreferrer" class="text-blue-700 font-bold underline text-lg"><i class="fab fa-linkedin mr-1"></i> LinkedIn Bio</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 mt-8 md:mt-0">
+                    <h3 class="font-bold text-lg mb-2 text-blue-700">Skills & Expertise</h3>
+                    <div class="flex flex-wrap gap-2 text-base">
+                        <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Sustainable Construction</span>
+                        <span class="bg-gray-100 text-gray-800 px-3 py-1 rounded-full">ESG Real Estate</span>
+                        <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full">Net Zero Carbon</span>
+                        <span class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full">Modular Construction</span>
+                        <span class="bg-purple-100 text-purple-700 px-3 py-1 rounded-full">BIM / Digital Twins</span>
+                        <span class="bg-pink-100 text-pink-700 px-3 py-1 rounded-full">PropTech & Automation</span>
+                        <span class="bg-gray-200 text-gray-800 px-3 py-1 rounded-full">Creative Financing</span>
+                        <span class="bg-teal-100 text-teal-700 px-3 py-1 rounded-full">Public Speaking</span>
+                    </div>
+                    <div class="mt-7">
+                        <h3 class="font-bold text-lg mb-2 text-blue-700">Featured Achievement</h3>
+                        <p class="mb-2">Winner, NYC Department of Buildings’ “Hack the Building Code” for innovating automated permit/code check software—reducing approval time by 80%.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="max-w-2xl mx-auto mt-10">
+                <div class="bg-white rounded-2xl shadow-xl p-6 card-hover">
+                    <h3 class="font-bold text-xl mb-2 text-blue-700">Testimonial</h3>
+                    <blockquote class="italic text-gray-700 border-l-4 border-blue-500 pl-5">
+                        “Aundre is the consummate professional, expert in his field, focused and exceptionally dedicated. He is a leader and a role model—committed to making a significant contribution to sustainability and community.”
+                        <div class="mt-2 font-semibold text-base text-right">- Andrea Holmes Thompkins</div>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- Media Tab -->
+        <section id="media" class="tab-section hidden">
+            <h2 class="section-title my-4">Media, Talks & Thought Leadership</h2>
+            <div class="grid md:grid-cols-2 gap-10">
+                <div>
+                    <h3 class="font-bold text-lg text-blue-700 mb-1">Triple Net Zero: The Future of Smart Building</h3>
+                    <p class="mb-3">RETCON Conference – Showcasing AoRa’s proposed large-scale triple net zero (energy, water, waste) smart building.</p>
+                    <a href="https://retconference.com/videos/2025/#:~:text=Triple%20Net%20Zero%3A%20The%20Future%20of%20Smart%20Building" target="_blank" rel="noopener noreferrer" class="inline-block px-4 py-2 rounded bg-blue-700 text-white font-bold hover:bg-blue-900">Find the talk in the RETCON video archive</a>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg text-blue-700 mb-1">Selected Appearances</h3>
+                    <ul class="list-disc pl-6 text-base">
+                        <li>Speaker at RETCON, IMN, World of Modular, iGlobal Forum</li>
+                        <li>Panelist: Commercial Observer, NYC Decarbonization Summits</li>
+                        <li><a class="text-blue-700 underline" href="https://www.linkedin.com/posts/aundreoldacre_decarbonization-sustainableconstruction-activity-7300915843851325440-ksML/" target="_blank" rel="noopener noreferrer">NYC Triple Net Zero Building Feature (LinkedIn)</a></li>
+                        <li>Featured in UVA #SustainabilitySpotlight, 2024</li>
+                        <li>Press: Coverage on AoRa’s mission, strategy, and projects in sustainability</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-10 max-w-2xl mx-auto text-center">
+                <p class="font-semibold text-lg mb-3">Looking for a keynote speaker or sustainability advisor?</p>
+                <a href="mailto:aundre@aoradev.com" class="px-6 py-3 bg-blue-700 text-white rounded font-bold inline-block hover:bg-blue-900 transition"><i class="fas fa-microphone mr-1"></i> Book Aundre for Speaking</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-50 border-t py-5 mt-20">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center px-4">
+            <div class="mb-3 md:mb-0 text-gray-700">
+                &copy; 2026 Aundre Oldacre. All rights reserved.
+            </div>
+            <div class="flex gap-7 text-gray-500">
+                <a href="https://www.linkedin.com/in/aundreoldacre/" target="_blank" rel="noopener noreferrer" aria-label="Aundre Oldacre on LinkedIn" class="hover:text-blue-600"><i class="fab fa-linkedin fa-xl"></i></a>
+                <a href="mailto:aundre@aoradev.com" aria-label="Email Aundre Oldacre" class="hover:text-blue-600"><i class="fas fa-envelope fa-xl"></i></a>
+                <a href="https://www.vmix.tv/" target="_blank" rel="noopener noreferrer" aria-label="VMIX website" class="hover:text-pink-600"><i class="fas fa-broadcast-tower fa-xl"></i></a>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
+
