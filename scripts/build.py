@@ -52,7 +52,7 @@ def page(path, title, desc, active, body, extra_head=""):
 <link rel="canonical" href="{canonical}">
 <meta property="og:title" content="{escape(title)}">
 <meta property="og:description" content="{escape(desc)}">
-<meta property="og:image" content="{SITE}/assets/gallery/headshot-2022.webp">
+<meta property="og:image" content="{SITE}/assets/aundre-headshot-blue-suit.webp">
 <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css" rel="stylesheet">
 <link href="{pre}assets/site.css" rel="stylesheet">
@@ -106,7 +106,7 @@ def section_title(text, sub=""):
 # ---------------------------------------------------------------- Home
 PERSON_LD = """<script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Aundre Oldacre","url":"https://aundreoldacre.com/",
-"image":"https://aundreoldacre.com/assets/gallery/headshot-2022.webp",
+"image":"https://aundreoldacre.com/assets/aundre-headshot-blue-suit.webp",
 "jobTitle":"Co-Founder and Managing Partner, AoRa Development; Founder and CEO, IncentEdge",
 "alumniOf":{"@type":"CollegeOrUniversity","name":"University of Virginia"},
 "knowsAbout":["Triple net zero development","Modular construction","Offsite construction","Automated permitting","Incentive stacking","C-PACE","Local Law 97"],
@@ -128,7 +128,7 @@ pipe_html = "".join(
 )
 
 home = f"""
-<section class="flex flex-col-reverse lg:flex-row lg:items-center gap-8">
+<section class="hero-band"><div class="max-w-7xl mx-auto px-4 flex flex-col-reverse lg:flex-row lg:items-center gap-10">
   <div class="flex-1">
     {h1("Innovation in the", "Built Environment")}
     <p class="text-xl mb-5 font-semibold">Aundre Oldacre builds triple net zero housing and infrastructure, and the AI tools that make those projects pencil, from site search to permit to factory to grid.</p>
@@ -145,17 +145,19 @@ home = f"""
     </div>
   </div>
   <div class="flex-1 flex justify-center items-center">
-    <img src="{{pre}}assets/gallery/headshot-2022.webp" fetchpriority="high" alt="Aundre Oldacre portrait" class="rounded-xl w-64 h-80 object-cover portrait border-4 border-blue-600 shadow-lg">
+    <img src="{{pre}}assets/aundre-headshot-blue-suit.webp" fetchpriority="high" alt="Aundre Oldacre portrait" class="hero-portrait">
   </div>
-</section>
+</div></section>
 
-<section class="mt-12 grid md:grid-cols-2 gap-8">
+<section class="mt-12 grid md:grid-cols-2 gap-8 items-start">
   <div class="{CARD}">
     <h2 class="section-title gradient-text text-2xl mb-3">AI Native Development, One Pipeline</h2>
     <p class="mb-4">Every stage of a real estate project is being turned into software, so deals that could not pencil last year can close this year.</p>
     <ol class="space-y-3">{pipe_html}</ol>
   </div>
-  <div class="{CARD} flex flex-col">
+  <div class="bg-white rounded-2xl shadow-lg card-hover flex flex-col overflow-hidden">
+    <img src="{{pre}}assets/work/aora-center-street.webp" alt="Rendering of AoRa Center in Mount Vernon, New York, at street level" class="w-full h-56 object-cover" loading="lazy">
+    <div class="p-7 flex flex-col flex-1">
     <h2 class="section-title gradient-text text-2xl mb-3">New York's First Triple Net Zero Project</h2>
     <p class="mb-3">AoRa Center in Mount Vernon is designed to produce its own energy, recycle its own water and divert its own waste, built with modular methods and financed through layered incentives.</p>
     <ul class="list-disc ml-6 text-gray-800 space-y-1 mb-4">
@@ -166,6 +168,7 @@ home = f"""
     </ul>
     <p class="text-sm text-gray-500 mb-4">The same water, waste and energy systems now scale to data center and district energy campuses.</p>
     <span class="inline-flex items-center mt-auto text-blue-600 font-semibold"><i class="fas fa-lightbulb mr-2"></i>"Sustainability and profitability can coexist through innovation."</span>
+    </div>
   </div>
 </section>
 

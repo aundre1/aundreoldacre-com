@@ -54,3 +54,11 @@ body { font-family: Inter, system-ui, -apple-system, sans-serif; background: #f8
 .prose-post a { color: #1d4ed8; text-decoration: underline; }
 .prose-post a.text-blue-700 { text-decoration: none; }
 .prose-post blockquote { margin: 1.8rem 0; padding: 1.1rem 1.4rem; background: #eff6ff; border-radius: .75rem; font-size: 1.2rem; font-weight: 600; color: #1e3a8a; }
+
+/* Home hero: full width band with a faded AoRa Center rendering behind the text */
+html, body { overflow-x: clip; }
+.hero-band { position: relative; isolation: isolate; margin: -2.5rem calc(50% - 50vw) 0; padding: 4rem 0 4.5rem; }
+.hero-band::before { content: ""; position: absolute; inset: 0; z-index: -2; background: url("work/aora-center-aerial.webp") center 35% / cover no-repeat; opacity: .28; }
+.hero-band::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #f8fafc 0%, rgba(248,250,252,.94) 42%, rgba(248,250,252,.55) 70%, rgba(248,250,252,.25) 100%), linear-gradient(180deg, rgba(248,250,252,0) 70%, #f8fafc 100%); }
+.hero-portrait { width: 22rem; max-width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 22%; border-radius: 1.75rem; border: 4px solid #fff; box-shadow: 0 24px 48px -12px rgba(30, 58, 138, .35), 0 0 0 1px rgba(37, 99, 235, .15); }
+@media (max-width: 1023px) { .hero-band::after { background: linear-gradient(180deg, rgba(248,250,252,.55) 0%, rgba(248,250,252,.92) 45%, #f8fafc 100%); } .hero-portrait { width: 16rem; } }
