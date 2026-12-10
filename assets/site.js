@@ -1,24 +1,48 @@
 "use strict";
-// Email links are assembled at runtime so the address never appears in the page source.
 (function () {
-  const u = ["aun", "dre"].join("");
-  const d = ["aora", "dev", ".com"].join("");
+  // Email links are assembled at runtime so the address never appears in page source.
+  const addr = ["aun", "dre"].join("") + "@" + ["aora", "dev", ".com"].join("");
   for (const el of document.querySelectorAll("[data-mail]")) {
-    const subject = el.getAttribute("data-subject");
-    el.setAttribute("href", "mailto:" + u + "@" + d + (subject ? "?subject=" + encodeURIComponent(subject) : ""));
+    const s = el.getAttribute("data-subject");
+    el.setAttribute("href", "mailto:" + addr + (s ? "?subject=" + encodeURIComponent(s) : ""));
   }
-  // Highlight the section currently in view in the top nav.
-  const links = [...document.querySelectorAll(".nav a[href^='#']")];
-  const targets = links.map(a => document.querySelector(a.getAttribute("href"))).filter(Boolean);
-  if (!("IntersectionObserver" in window) || !targets.length) return;
-  const io = new IntersectionObserver(entries => {
-    for (const e of entries) {
-      if (!e.isIntersecting) continue;
-      for (const a of links) {
-        if (a.getAttribute("href") === "#" + e.target.id) a.setAttribute("aria-current", "true");
-        else a.removeAttribute("aria-current");
-      }
-    }
-  }, { rootMargin: "-45% 0px -50% 0px" });
-  targets.forEach(t => io.observe(t));
+
+  // Mobile menu.
+  const btn = document.querySelector(".menu-btn");
+  const menu = document.getElementById("site-menu");
+  if (btn && menu) {
+    btn.addEventListener("click", () => {
+      const open = menu.classList.toggle("open");
+      menu.classList.toggle("hidden", !open);
+      btn.setAttribute("aria-expanded", String(open));
+    });
+  }
+
+  // Gallery album filter.
+  const chips = [...document.querySelectorAll(".chip")];
+  const items = [...document.querySelectorAll(".g-item")];
+  for (const c of chips) {
+    c.addEventListener("click", () => {
+      const a = c.dataset.album;
+      chips.forEach(x => { const on = x === c; x.classList.toggle("chip-on", on); x.setAttribute("aria-pressed", String(on)); });
+      items.forEach(i => { i.hidden = !(a === "all" || i.dataset.album === a); });
+    });
+  }
+
+  // Lightbox with previous/next across the currently visible photos.
+  const box = document.getElementById("lightbox");
+  if (!box || typeof box.showModal !== "function") return;
+  const img = box.querySelector("img"), cap = box.querySelector(".lb-cap");
+  let idx = 0;
+  const visible = () => items.filter(i => !i.hidden).map(i => i.querySelector("button"));
+  const show = b => { img.src = b.dataset.full; img.alt = b.dataset.caption; cap.textContent = b.dataset.caption; };
+  const step = d => { const v = visible(); idx = (idx + d + v.length) % v.length; show(v[idx]); };
+  items.forEach(i => i.querySelector("button").addEventListener("click", e => {
+    const b = e.currentTarget; idx = visible().indexOf(b); show(b); box.showModal();
+  }));
+  box.querySelector(".lb-close").addEventListener("click", () => box.close());
+  box.querySelector(".lb-prev").addEventListener("click", () => step(-1));
+  box.querySelector(".lb-next").addEventListener("click", () => step(1));
+  box.addEventListener("click", e => { if (e.target === box) box.close(); });
+  box.addEventListener("keydown", e => { if (e.key === "ArrowLeft") step(-1); if (e.key === "ArrowRight") step(1); });
 })();
