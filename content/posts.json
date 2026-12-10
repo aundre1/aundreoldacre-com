@@ -1,0 +1,13 @@
+{
+  "_note": "Newest first is not required; the build sorts by date. Body HTML lives in content/posts/<slug>.html.",
+  "posts": [
+    {
+      "slug": "dob-made-it-policy",
+      "date": "2026-12-09",
+      "title": "We won a hackathon in 2021. In 2026, the city made it policy.",
+      "summary": "How our 2021 DOB challenge entry for 3D automated permitting turned into Buildings Bulletin 2026-003.",
+      "tag": "Permitting and AI",
+      "description": "In 2021 AoRa Development and Future Insight won the NYC DOB Hack the Building Code challenge. In 2026, DOB Buildings Bulletin 2026-003 opened the door to BIM code compliance software."
+    }
+  ]
+}

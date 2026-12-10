@@ -104,6 +104,8 @@ def section_title(text, sub=""):
 
 
 # ---------------------------------------------------------------- Home
+import json
+LATEST = max(json.loads((ROOT / "content/posts.json").read_text())["posts"], key=lambda x: x["date"])
 PERSON_LD = """<script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Aundre Oldacre","url":"https://aundreoldacre.com/",
 "image":"https://aundreoldacre.com/assets/aundre-headshot-blue-suit.webp",
@@ -173,10 +175,10 @@ home = f"""
 </section>
 
 <section class="mt-12 grid md:grid-cols-3 gap-8">
-  <a href="{{pre}}blog/dob-made-it-policy.html" class="{CARD} block">
+  <a href="{{pre}}blog/{LATEST["slug"]}.html" class="{CARD} block">
     <div class="text-sm font-semibold text-blue-700 mb-2"><i class="fas fa-pen-nib mr-1"></i>Latest writing</div>
-    <h3 class="text-xl font-bold mb-2">We won a hackathon in 2021. In 2026, the city made it policy.</h3>
-    <p class="text-gray-600">How our automated permitting entry became DOB Buildings Bulletin 2026-003.</p>
+    <h3 class="text-xl font-bold mb-2">{escape(LATEST["title"])}</h3>
+    <p class="text-gray-600">{escape(LATEST["summary"])}</p>
   </a>
   <a href="{{pre}}recognition.html" class="{CARD} block">
     <div class="text-sm font-semibold text-blue-700 mb-2"><i class="fas fa-award mr-1"></i>Recognition</div>
@@ -380,22 +382,8 @@ page("media.html", "Media and Talks | Aundre Oldacre",
      "media.html", media)
 
 # ---------------------------------------------------------------- Gallery
-GALLERY = [
-    ("athletics", "uva-400m.webp", "Racing for Virginia Track and Field."),
-    ("athletics", "uva-night-race.webp", "Night meet on the track at Virginia."),
-    ("athletics", "uva-track-family-jmu.webp", "Family in the stands at a JMU meet, Virginia shirt on."),
-    ("athletics", "soccer-header.webp", "High school yearbook: \"Aundre Oldacre shoots for the sky.\""),
-    ("dj", "djing.webp", "Behind the decks as DJ Deluxe."),
-    ("dj", "vibe-awards.webp", "DJ Deluxe on stage at the Vibe Awards."),
-    ("dj", "production-studio.webp", "In the VMIX production studio."),
-    ("dj", "dj-deluxe-press.webp", "DJ technology conference profile of DJ Deluxe and VMIX."),
-    ("career", "morgan-stanley.webp", "Morgan Stanley badge from the Wall Street years."),
-    ("career", "obama.webp", "Meeting Barack Obama."),
-    ("career", "headshot-2022.webp", "Portrait, 2022."),
-    ("life", "dad-hbc.webp", "With my dad in my youth soccer days."),
-    ("life", "zipline.webp", "Upside down on a zipline. Same approach as most deals."),
-    ("life", "skiing.webp", "Ski lodge break between runs."),
-]
+import json
+GALLERY = [(p["album"], p["file"], p["caption"]) for p in json.loads((ROOT / "content/gallery.json").read_text())["photos"]]
 ALBUMS = [("all", "All"), ("athletics", "Athletics"), ("dj", "DJ Deluxe &amp; VMIX"), ("career", "Career &amp; Events"), ("life", "Family &amp; Life")]
 chips = "".join(f'<button class="chip{" chip-on" if k == "all" else ""}" data-album="{k}" aria-pressed="{"true" if k == "all" else "false"}">{l}</button>' for k, l in ALBUMS)
 tiles = "".join(f"""<figure class="g-item" data-album="{a}">
@@ -450,13 +438,14 @@ page("contact.html", "Contact | Aundre Oldacre",
      "contact.html", contact)
 
 # ---------------------------------------------------------------- Blog
-POSTS = [
-    ("dob-made-it-policy.html", "December 9, 2026", "2026-12-09", "We won a hackathon in 2021. In 2026, the city made it policy.",
-     "How our 2021 DOB challenge entry for 3D automated permitting turned into Buildings Bulletin 2026-003.", "Permitting and AI"),
-]
+from datetime import date as _date
+POSTS_DATA = sorted(json.loads((ROOT / "content/posts.json").read_text())["posts"], key=lambda x: x["date"], reverse=True)
+def _nice(iso):
+    d = _date.fromisoformat(iso); return f"{d:%B} {d.day}, {d.year}"
+POSTS = [(p["slug"] + ".html", _nice(p["date"]), p["date"], p["title"], p["summary"], p["tag"]) for p in POSTS_DATA]
 post_cards = "".join(f"""<a href="{f}" class="{CARD} block">
   <div class="text-sm font-semibold text-blue-700 mb-1">{tag}</div>
-  <h2 class="text-2xl font-bold mb-2">{t}</h2><p class="text-gray-700 mb-2">{s}</p><time datetime="{iso}" class="text-sm text-gray-500">{d}</time>
+  <h2 class="text-2xl font-bold mb-2">{escape(t)}</h2><p class="text-gray-700 mb-2">{escape(s)}</p><time datetime="{iso}" class="text-sm text-gray-500">{d}</time>
 </a>""" for f, d, iso, t, s, tag in POSTS)
 blog_index = f"""
 {section_title("Writing", "Notes from inside the deals on permitting and AI, capital and incentives, and triple net zero infrastructure.")}
@@ -466,27 +455,18 @@ page("blog/index.html", "Writing | Aundre Oldacre",
      "Aundre Oldacre on automated permitting, incentive stacking, modular construction and triple net zero infrastructure.",
      "blog/", blog_index)
 
-post = f"""
+for p in POSTS_DATA:
+    body = (ROOT / "content/posts" / (p["slug"] + ".html")).read_text()
+    ld = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"], "datePublished": p["date"], "author": {"@type": "Person", "name": "Aundre Oldacre", "url": SITE + "/"}}) + "</script>"
+    html = f"""
 <article class="max-w-3xl mx-auto bg-white rounded-2xl shadow-lg p-8 md:p-12 prose-post">
   <a href="./" class="text-blue-700 font-semibold"><i class="fas fa-arrow-left mr-1"></i>All writing</a>
-  <h1 class="gradient-text text-3xl md:text-4xl font-extrabold mt-4 mb-3">We won a hackathon in 2021. In 2026, the city made it policy.</h1>
-  <p class="text-gray-500 mb-8"><time datetime="2026-12-09">December 9, 2026</time> by Aundre Oldacre</p>
-  <p>In November 2021 the NYC Department of Buildings named five winners of its second Hack the Building Code Innovation Challenge. One of them was a digital permitting platform from AoRa Development and Future Insight. The idea was simple to say and hard to build: let designers submit a BIM model, check it automatically against the building code and zoning rules, and fix problems before anyone at the city opens the file.</p>
-  <p>At the time I described it as bringing a 3D automated permitting process to New York, so applicants could check their own plans before filing.</p>
-  <h2>What changed in January</h2>
-  <p>On January 21, 2026, DOB issued <a href="https://www.nyc.gov/assets/buildings/bldgs_bulletins/bb_2026-003.pdf" target="_blank" rel="noopener noreferrer">Buildings Bulletin 2026-003</a>. It gives registered design professionals guidance on using BIM compliance check software before filing, to test a 3D model against selected NYC Code provisions. The bulletin points back to the 2021 challenge and notes that one of the winning technologies used software to check BIM plans for code compliance. It names no company, and it is clear that the software is voluntary, is not evaluated by DOB and does not replace the required construction documents.</p>
-  <p>Ours was the only BIM compliance entry among the five 2021 winners. Five years from a hackathon to formal agency guidance is fast for building code.</p>
-  <h2>Why it matters for anyone building in New York</h2>
-  <p>Permitting time is carrying cost. Every month a project waits on plan review is a month of interest, insurance and opportunity cost before a shovel moves. Our target for automated checking was to cut approval time by up to 80 percent. The bulletin does not promise that, and nothing yet proves it at city scale. What it does is make a pre filing code check a recognized step instead of a private experiment.</p>
-  <blockquote>The fastest plan review is the one that finds nothing, because the model was already checked.</blockquote>
-  <h2>Where this goes next</h2>
-  <p>Automated permitting is one stage of a larger pipeline: AI site scouting, underwriting with every incentive modeled first, factory built midrise construction and buildings that run at triple net zero energy, water and waste. Each stage that becomes software removes weeks and equity from a deal. The permitting stage just got official support.</p>
-  <p>If you are a design team, a city agency or a capital partner who wants to put this to work on a real project, <a href="../contact.html" data-mail data-subject="Automated permitting">email me</a>.</p>
+  <h1 class="gradient-text text-3xl md:text-4xl font-extrabold mt-4 mb-3">{escape(p["title"])}</h1>
+  <p class="text-gray-500 mb-8"><time datetime="{p["date"]}">{_nice(p["date"])}</time> by Aundre Oldacre</p>
+  {body}
 </article>
 """
-page("blog/dob-made-it-policy.html", "We won a hackathon in 2021. In 2026, the city made it policy. | Aundre Oldacre",
-     "In 2021 AoRa Development and Future Insight won the NYC DOB Hack the Building Code challenge. In 2026, DOB Buildings Bulletin 2026-003 opened the door to BIM code compliance software.",
-     "blog/", post)
+    page("blog/" + p["slug"] + ".html", p["title"] + " | Aundre Oldacre", p["description"], "blog/", html, ld)
 
 # ---------------------------------------------------------------- SEO files
 pages = ["", "journey.html", "ventures.html", "recognition.html", "media.html", "gallery.html", "contact.html", "blog/"] + ["blog/" + p[0] for p in POSTS]
