@@ -133,13 +133,13 @@ home = f"""
 <section class="hero-band"><div class="max-w-7xl mx-auto px-4 flex flex-col-reverse lg:flex-row lg:items-center gap-10">
   <div class="flex-1">
     {h1("Innovation in the", "Built Environment")}
-    <p class="text-xl mb-5 font-semibold">Aundre Oldacre builds triple net zero housing and infrastructure, and the AI tools that make those projects pencil, from site search to permit to factory to grid.</p>
+    <p class="text-xl mb-5 font-semibold">Aundre Oldacre builds sustainable real estate and infrastructure, and the AI tools that make those projects pencil, from site search to permit to factory to grid.</p>
     <ul class="list-disc ml-6 text-lg text-gray-700 space-y-2">
       <li>Co-Founder &amp; Managing Partner, <a href="{{pre}}ventures.html" class="underline text-blue-700 font-semibold">AoRa Development</a></li>
       <li>Founder &amp; CEO, <a href="{{pre}}ventures.html" class="underline text-blue-700 font-semibold">IncentEdge</a> and CityLens</li>
       <li>Former Chair, Off-Site Construction Council, National Institute of Building Sciences (2021 to 2023)</li>
       <li>Winner, NYC Department of Buildings "Hack the Building Code" challenge for automated permitting</li>
-      <li>Developing New York's first <b>Triple Net Zero</b> (energy, water, waste) project</li>
+      <li>Pursuing New York's first <b>Triple Net Zero</b> (energy, water, waste) project</li>
     </ul>
     <div class="mt-7 flex flex-wrap gap-5">
       {mail('<i class="fas fa-envelope mr-2"></i>Contact', "Introduction via aundreoldacre.com", BTN)}
@@ -197,7 +197,7 @@ home = f"""
 </section>
 """
 page("index.html", "Aundre Oldacre | Innovation in the Built Environment",
-     "Aundre Oldacre builds triple net zero housing and infrastructure and the AI tools behind them: AoRa Development, IncentEdge, CityLens and Modular Midrise.",
+     "Aundre Oldacre builds sustainable real estate and infrastructure and the AI tools behind them: AoRa Development, IncentEdge, CityLens, Modular Midrise and Deluxe Energy.",
      "index.html", home, PERSON_LD)
 
 # ---------------------------------------------------------------- Journey
@@ -205,13 +205,15 @@ JOURNEY = [
     ("1994 to 1998", "fa-person-running", "University of Virginia", "Ran the 400 and 800 meters for Virginia Track and Field and earned my bachelor's degree. Track still shapes how I execute: the clock does not negotiate.", "uva-400m.webp"),
     ("1998 to 2006", "fa-building-columns", "Morgan Stanley and Credit Suisse", "Structured finance and government treasuries on Wall Street, learning how capital is priced, stacked and protected. On the side I started C-10 Productions, a music production company.", "morgan-stanley.webp"),
     ("Early 2000s", "fa-house", "Brooklyn brownstones", "Bought and renovated my first homes in Brooklyn and became a multifamily owner operator. Two decades later I still own and run buildings, which keeps every theory honest.", None),
-    ("2003", "fa-tv", "DJ Deluxe and the video remix", "Began showcasing video mixes nationally on the Weekend Vibe Show, the first time a video remix aired on a national television show. Mixes followed on BET, MTV and the Vibe Awards stage.", "vibe-awards.webp"),
+    ("2003", "fa-tv", "DJ Deluxe, pioneer of the video remix", "Pioneered the video remix and was the first to ever do it, debuting my video mixes nationally on the Weekend Vibe Show, the first video remix on a national television show. Mixes followed on BET, MTV and the Vibe Awards stage.", "vibe-awards.webp"),
     ("2005", "fa-video", "Founded VMIX", "Combined DJing, finance and production into VMIX, a media and events company whose clients included Pepsi, Interscope, Def Jam, Sony BMG, BET, ESPN, Ford and Vibe.", "production-studio.webp"),
-    ("2018", "fa-city", "Co-founded AoRa Development", "An MWBE certified developer of transit oriented, triple net zero housing in New York. Earned certificates in real estate and construction finance from Cornell and Columbia to sharpen the craft.", None),
+    ("2018", "fa-city", "Co-founded AoRa Development", "An MWBE certified real estate developer. We built a subdivision of single family homes, completed a long run of renovations, and added sustainability consulting alongside ground up development. Earned certificates in real estate and construction finance from Cornell and Columbia to sharpen the craft.", None),
     ("2021", "fa-trophy", "NIBS council chair and DOB challenge winner", "Chaired the national Off-Site Construction Council at NIBS, and with Future Insight won the NYC Department of Buildings challenge for 3D automated permitting.", None),
+    ("2022", "fa-school", "Ember Charter School board", "Joined the Board of Trustees of Ember Charter School in Brooklyn and have served on it since.", None),
     ("2022", "fa-hand-holding-dollar", "EIC NY PACE board", "Joined the board of the Energy Improvement Corporation, New York's statewide C-PACE program, and later became chair of its Finance Committee.", None),
-    ("2024", "fa-microchip", "Founded IncentEdge", "Built an AI incentive intelligence platform, including CityLens for Local Law 97, without a coding background and on a lean budget.", None),
-    ("2026", "fa-server", "Modular Midrise and infrastructure", "Designing triple net zero for the Mount Vernon project proved the same water, waste and energy systems work at district scale. That led to sustainable data center and district energy campuses, and to Modular Midrise, our robotic factory venture.", None),
+    ("2025", "fa-leaf", "Decarb Summits", "Began speaking at Decarb Summit events in New York on building decarbonization and financing. In March 2026 I was named to the Decarb Summits advisory board.", None),
+    ("2026", "fa-server", "AoRa, Modular Midrise and Deluxe Energy", "AoRa Development keeps building. We are revamping Modular Midrise, our robotic factory venture, and exploring sustainable infrastructure and data centers under the Deluxe Energy brand, a company still to come.", None),
+    ("November 2026", "fa-microchip", "Founded IncentEdge", "Founded an AI incentive intelligence platform, including CityLens for Local Law 97, built without a coding background and on a lean budget.", None),
 ]
 j_items = ""
 for yr, ic, t, d, img in JOURNEY:
@@ -246,13 +248,15 @@ journey = f"""
       <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full">C-PACE Finance</span>
       <span class="bg-pink-100 text-pink-700 px-3 py-1 rounded-full">AI and PropTech</span>
       <span class="bg-indigo-100 text-indigo-700 px-3 py-1 rounded-full">District Energy</span>
+      <span class="bg-red-100 text-red-700 px-3 py-1 rounded-full">Value Engineering</span>
+      <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">Capital Stack Structuring</span>
       <span class="bg-gray-100 text-gray-800 px-3 py-1 rounded-full">Public Speaking</span>
     </div>
   </div>
 </div>
 """
 page("journey.html", "Journey | Aundre Oldacre",
-     "From UVA track and Wall Street to DJ Deluxe, Brooklyn brownstones, AoRa Development, IncentEdge and triple net zero infrastructure.",
+     "From UVA track and Wall Street to DJ Deluxe, Brooklyn brownstones, AoRa Development, IncentEdge and Deluxe Energy infrastructure.",
      "journey.html", journey)
 
 # ---------------------------------------------------------------- Ventures
@@ -261,7 +265,7 @@ def soc(items):
         f'<a href="{u}" target="_blank" rel="noopener noreferrer" aria-label="{escape(l)}" title="{escape(l)}" class="hover:text-blue-700"><i class="fab {i} fa-lg"></i></a>' for i, u, l in items) + "</div>"
 
 VENTURES = [
-    ("aora-development-logo.webp", 188, "AoRa Development", "text-blue-700", "Transit oriented, triple net zero development in New York that combines clean energy, offsite construction and incentive financing to reduce the equity a project needs.", [("https://www.aoradev.com/", "Visit AoRa Development")], [("fa-linkedin", "https://www.linkedin.com/company/aora-development", "AoRa Development on LinkedIn")]),
+    ("aora-development-logo.webp", 188, "AoRa Development", "text-blue-700", "An MWBE certified real estate developer that has built a subdivision of single family homes, completed many renovations, and offers sustainability consulting and ground up development in New York.", [("https://www.aoradev.com/", "Visit AoRa Development")], [("fa-linkedin", "https://www.linkedin.com/company/aora-development", "AoRa Development on LinkedIn")]),
     ("modular-midrise-logo.webp", 162, "Modular Midrise", "text-green-700", "A robotic, factory finished kit of parts for multifamily housing, built with Garrison Architects and Arup, that shortens schedules, improves quality and reduces waste.", [("https://www.modularmidrise.com/", "Explore Modular Midrise")], []),
     ("incentedge-logo.webp", 208, "IncentEdge", "text-teal-700", "An incentive intelligence platform that matches buildings to grants, rebates and tax credits with a source on every dollar. Its CityLens tool shows New York owners their Local Law 97 exposure.", [("https://www.incentedge.com/", "Explore IncentEdge")], []),
     ("vmix-logo.webp", 126, "VMIX.TV", "text-pink-600", "Founded in 2005, the creative media and events company behind the DJ Deluxe video remixes, producing music, sports and entertainment content for networks and brands.", [("https://www.vmix.tv/", "Visit VMIX.TV"), ("https://thisishowwerock.com/", "Watch the work on This Is How We Rock")], []),
@@ -278,17 +282,18 @@ for logo, w, name, color, desc, links, socials in VENTURES:
   <div class="mt-auto space-y-1">{lk}{soc(socials) if socials else ""}</div>
 </article>"""
 v_cards += f"""<article class="bg-white p-6 rounded-2xl shadow-md card-hover flex flex-col">
-  <div class="venture-logo"><i class="fas fa-server text-6xl text-blue-700"></i></div>
-  <h2 class="text-xl font-bold mb-2 text-blue-700">Infrastructure</h2>
-  <p class="mb-4">Sustainable data center and district energy campuses that pair compute with shared energy, water and waste systems, so host communities gain heat, power and tax base instead of load.</p>
-  <div class="mt-auto">{mail("Discuss a partnership", "Infrastructure partnership", "text-blue-700 hover:underline font-semibold")}</div>
+  <div class="venture-logo" style="--logo-width: 112px"><img src="{{pre}}assets/deluxe-energy-logo.webp" alt="Deluxe Energy logo" loading="lazy" decoding="async"></div>
+  <h2 class="text-xl font-bold mb-2 text-blue-800">Deluxe Energy</h2>
+  <p class="mb-2">Our infrastructure company of the future: sustainable data center and district energy campuses that pair compute with shared energy, water and waste systems, so host communities gain heat, power and tax base instead of load.</p>
+  <p class="mb-4 text-sm text-gray-500">In development. The company has not been formed yet.</p>
+  <div class="mt-auto">{mail("Discuss a partnership", "Deluxe Energy partnership", "text-blue-800 hover:underline font-semibold")}</div>
 </article>"""
 ventures = f"""
 {section_title("Ventures &amp; Entrepreneurship", "Each company does one job in the development pipeline. Together they move a project from site search to occupancy with fewer handoffs, less equity and a smaller footprint.")}
 <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">{v_cards}</div>
 """
 page("ventures.html", "Ventures | Aundre Oldacre",
-     "AoRa Development, Modular Midrise, IncentEdge, VMIX, Deluxe XL, CustaKey and infrastructure ventures led by Aundre Oldacre.",
+     "AoRa Development, Modular Midrise, IncentEdge, VMIX, Deluxe XL, CustaKey and Deluxe Energy, ventures led by Aundre Oldacre.",
      "ventures.html", ventures)
 
 # ---------------------------------------------------------------- Recognition
@@ -302,8 +307,8 @@ RECOG = [
 ]
 BOARDS = [
     ("Energy Improvement Corporation (EIC NY PACE)", "Board member; Chair of the Finance Committee"),
-    ("Decarb Summits", "Board member"),
-    ("Ember Charter School, Brooklyn", "Board member"),
+    ("Decarb Summits", "Advisory board member"),
+    ("Ember Charter School, Brooklyn", "Trustee, Board of Trustees, since 2022"),
     ("National Institute of Building Sciences", "Chair, Off-Site Construction Council, 2021 to 2023 (<a class='text-blue-700 underline' target='_blank' rel='noopener noreferrer' href='https://drupal.nibs.org/blog/nibs-board-directors-and-councils-announce-2021-2022-leadership'>NIBS announcement</a>)"),
     ("New York Real Estate Chamber (NYREC)", "Member"),
 ]
@@ -475,10 +480,10 @@ pages = ["", "journey.html", "ventures.html", "recognition.html", "media.html", 
 (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
 (ROOT / "llms.txt").write_text(f"""# Aundre Oldacre
 
-> Co-Founder and Managing Partner of AoRa Development and Founder and CEO of IncentEdge. Works on innovation in the built environment: triple net zero (energy, water, waste) development, modular construction, automated permitting, incentive stacking and sustainable infrastructure.
+> Co-Founder and Managing Partner of AoRa Development and Founder and CEO of IncentEdge. Works on innovation in the built environment: real estate development, sustainability consulting, modular construction, automated permitting, incentive stacking and sustainable infrastructure.
 
 - [Journey]({SITE}/journey.html): UVA track, Morgan Stanley and Credit Suisse, DJ Deluxe and VMIX, Brooklyn brownstones, AoRa, IncentEdge
-- [Ventures]({SITE}/ventures.html): AoRa Development, Modular Midrise, IncentEdge, VMIX, Deluxe XL, CustaKey
+- [Ventures]({SITE}/ventures.html): AoRa Development, Modular Midrise, IncentEdge, VMIX, Deluxe XL, CustaKey, Deluxe Energy
 - [Recognition]({SITE}/recognition.html): NYC DOB challenge winner 2021, ENYA 2025 nominee, NIBS Off-Site Construction Council chair 2021 to 2023, EIC NY PACE board
 - [Media]({SITE}/media.html): press and talks
 - [Writing]({SITE}/blog/): articles
