@@ -268,7 +268,8 @@ VENTURES = [
     ("aora-development-logo.webp", 188, "AoRa Development", "text-blue-700", "An MWBE certified real estate developer that has built a subdivision of single family homes, completed many renovations, and offers sustainability consulting and ground up development in New York.", [("https://www.aoradev.com/", "Visit AoRa Development")], [("fa-linkedin", "https://www.linkedin.com/company/aora-development", "AoRa Development on LinkedIn")]),
     ("modular-midrise-logo.webp", 162, "Modular Midrise", "text-green-700", "A robotic, factory finished kit of parts for multifamily housing, built with Garrison Architects and Arup, that shortens schedules, improves quality and reduces waste.", [("https://www.modularmidrise.com/", "Explore Modular Midrise")], []),
     ("incentedge-logo.webp", 208, "IncentEdge", "text-teal-700", "An incentive intelligence platform that matches buildings to grants, rebates and tax credits with a source on every dollar. Its CityLens tool shows New York owners their Local Law 97 exposure.", [("https://www.incentedge.com/", "Explore IncentEdge")], []),
-    ("vmix-logo.webp", 126, "VMIX.TV", "text-pink-600", "Founded in 2005, the creative media and events company behind the DJ Deluxe video remixes, producing music, sports and entertainment content for networks and brands.", [("https://www.vmix.tv/", "Visit VMIX.TV"), ("https://thisishowwerock.com/", "Watch the work on This Is How We Rock")], []),
+    ("vmix-logo.webp", 126, "VMIX.TV", "text-pink-600", "Founded in 2005, the creative media and events company behind the DJ Deluxe video remixes, producing music, sports and entertainment content for networks and brands.", [("https://www.vmix.tv/", "Visit VMIX.TV")], []),
+    ("this-is-how-we-rock-logo.webp", 190, "This Is How We Rock", "text-red-700", "The home of DJ Deluxe's video remixes, a site to watch the mixes that started on national television and carried through BET, MTV and the Vibe Awards.", [("https://www.thisishowwerock.com/", "Watch on This Is How We Rock")], []),
     ("deluxe-xl-logo.webp", 82, "Deluxe XL", "text-yellow-700", "A mobile entertainment and experiential marketing platform built for brand activations, live events and national tours.", [("https://www.deluxexl.com/", "Visit Deluxe XL")], [("fa-instagram", "https://www.instagram.com/deluxexl/", "Deluxe XL on Instagram"), ("fa-facebook", "https://www.facebook.com/deluxexl", "Deluxe XL on Facebook"), ("fa-x-twitter", "https://twitter.com/thedeluxexl", "Deluxe XL on X")]),
     ("custakey-logo.webp", 182, "CustaKey", "text-green-700", "A personalized key and property access venture that Aundre founded and led as CEO.", [("https://custakey.com/", "Visit CustaKey")], []),
 ]
@@ -293,7 +294,7 @@ ventures = f"""
 <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">{v_cards}</div>
 """
 page("ventures.html", "Ventures | Aundre Oldacre",
-     "AoRa Development, Modular Midrise, IncentEdge, VMIX, Deluxe XL, CustaKey and Deluxe Energy, ventures led by Aundre Oldacre.",
+     "AoRa Development, Modular Midrise, IncentEdge, VMIX, This Is How We Rock, Deluxe XL, CustaKey and Deluxe Energy, ventures led by Aundre Oldacre.",
      "ventures.html", ventures)
 
 # ---------------------------------------------------------------- Recognition
@@ -483,7 +484,7 @@ pages = ["", "journey.html", "ventures.html", "recognition.html", "media.html", 
 > Co-Founder and Managing Partner of AoRa Development and Founder and CEO of IncentEdge. Works on innovation in the built environment: real estate development, sustainability consulting, modular construction, automated permitting, incentive stacking and sustainable infrastructure.
 
 - [Journey]({SITE}/journey.html): UVA track, Morgan Stanley and Credit Suisse, DJ Deluxe and VMIX, Brooklyn brownstones, AoRa, IncentEdge
-- [Ventures]({SITE}/ventures.html): AoRa Development, Modular Midrise, IncentEdge, VMIX, Deluxe XL, CustaKey, Deluxe Energy
+- [Ventures]({SITE}/ventures.html): AoRa Development, Modular Midrise, IncentEdge, VMIX, This Is How We Rock, Deluxe XL, CustaKey, Deluxe Energy
 - [Recognition]({SITE}/recognition.html): NYC DOB challenge winner 2021, ENYA 2025 nominee, NIBS Off-Site Construction Council chair 2021 to 2023, EIC NY PACE board
 - [Media]({SITE}/media.html): press and talks
 - [Writing]({SITE}/blog/): articles
