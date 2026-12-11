@@ -289,12 +289,18 @@ v_cards += f"""<article class="bg-white p-6 rounded-2xl shadow-md card-hover fle
   <p class="mb-4 text-sm text-gray-500">In development. The company has not been formed yet.</p>
   <div class="mt-auto">{mail("Discuss a partnership", "Deluxe Energy partnership", "text-blue-800 hover:underline font-semibold")}</div>
 </article>"""
+v_cards += f"""<article class="bg-white p-6 rounded-2xl shadow-md card-hover flex flex-col">
+  <div class="venture-logo" style="--logo-width: 100px"><img src="{{pre}}assets/feel-the-vibe-logo.webp" alt="Feel the Vibe logo" loading="lazy" decoding="async"></div>
+  <h2 class="text-xl font-bold mb-2 text-yellow-700">Feel the Vibe</h2>
+  <p class="mb-4">A television show script I created: an hour long urban magazine style show spanning music, fashion, sports, technology and lifestyle, built as a positive celebration of urban culture and how it shaped pop culture.</p>
+  <div class="mt-auto"><a href="https://www.thisishowwerock.com/watch/feel-the-vibe-pilot" target="_blank" rel="noopener noreferrer" class="text-yellow-700 hover:underline font-semibold block">Watch the pilot</a></div>
+</article>"""
 ventures = f"""
 {section_title("Ventures &amp; Entrepreneurship", "Each company does one job in the development pipeline. Together they move a project from site search to occupancy with fewer handoffs, less equity and a smaller footprint.")}
 <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">{v_cards}</div>
 """
 page("ventures.html", "Ventures | Aundre Oldacre",
-     "AoRa Development, Modular Midrise, IncentEdge, VMIX, This Is How We Rock, Deluxe XL, CustaKey and Deluxe Energy, ventures led by Aundre Oldacre.",
+     "AoRa Development, Modular Midrise, IncentEdge, VMIX, This Is How We Rock, Deluxe XL, CustaKey, Deluxe Energy and Feel the Vibe, ventures led by Aundre Oldacre.",
      "ventures.html", ventures)
 
 # ---------------------------------------------------------------- Recognition
@@ -484,7 +490,7 @@ pages = ["", "journey.html", "ventures.html", "recognition.html", "media.html", 
 > Co-Founder and Managing Partner of AoRa Development and Founder and CEO of IncentEdge. Works on innovation in the built environment: real estate development, sustainability consulting, modular construction, automated permitting, incentive stacking and sustainable infrastructure.
 
 - [Journey]({SITE}/journey.html): UVA track, Morgan Stanley and Credit Suisse, DJ Deluxe and VMIX, Brooklyn brownstones, AoRa, IncentEdge
-- [Ventures]({SITE}/ventures.html): AoRa Development, Modular Midrise, IncentEdge, VMIX, This Is How We Rock, Deluxe XL, CustaKey, Deluxe Energy
+- [Ventures]({SITE}/ventures.html): AoRa Development, Modular Midrise, IncentEdge, VMIX, This Is How We Rock, Deluxe XL, CustaKey, Deluxe Energy, Feel the Vibe
 - [Recognition]({SITE}/recognition.html): NYC DOB challenge winner 2021, ENYA 2025 nominee, NIBS Off-Site Construction Council chair 2021 to 2023, EIC NY PACE board
 - [Media]({SITE}/media.html): press and talks
 - [Writing]({SITE}/blog/): articles
