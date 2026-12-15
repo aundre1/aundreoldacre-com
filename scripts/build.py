@@ -283,11 +283,11 @@ for logo, w, name, color, desc, links, socials in VENTURES:
   <div class="mt-auto space-y-1">{lk}{soc(socials) if socials else ""}</div>
 </article>"""
 v_cards += f"""<article class="bg-white p-6 rounded-2xl shadow-md card-hover flex flex-col">
-  <div class="venture-logo" style="--logo-width: 112px"><img src="{{pre}}assets/deluxe-energy-logo.webp" alt="Deluxe Energy logo" loading="lazy" decoding="async"></div>
+  <div class="venture-logo" style="--logo-width: 150px"><img src="{{pre}}assets/deluxe-energy-logo-color.webp" alt="Deluxe Energy logo" loading="lazy" decoding="async"></div>
   <h2 class="text-xl font-bold mb-2 text-blue-800">Deluxe Energy</h2>
   <p class="mb-2">Our infrastructure company of the future: sustainable data center and district energy campuses that pair compute with shared energy, water and waste systems, so host communities gain heat, power and tax base instead of load.</p>
   <p class="mb-4 text-sm text-gray-500">In development. The company has not been formed yet.</p>
-  <div class="mt-auto">{mail("Discuss a partnership", "Deluxe Energy partnership", "text-blue-800 hover:underline font-semibold")}</div>
+  <div class="mt-auto space-y-1"><a href="https://www.deluxeenergypartners.com/" target="_blank" rel="noopener noreferrer" class="text-blue-800 hover:underline font-semibold block">Visit Deluxe Energy</a>{mail("Discuss a partnership", "Deluxe Energy partnership", "text-blue-800 hover:underline font-semibold block")}</div>
 </article>"""
 v_cards += f"""<article class="bg-white p-6 rounded-2xl shadow-md card-hover flex flex-col">
   <div class="venture-logo" style="--logo-width: 100px"><img src="{{pre}}assets/feel-the-vibe-logo.webp" alt="Feel the Vibe logo" loading="lazy" decoding="async"></div>
