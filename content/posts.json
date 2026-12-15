@@ -8,6 +8,14 @@
       "summary": "How our 2021 DOB challenge entry for 3D automated permitting turned into Buildings Bulletin 2026-003.",
       "tag": "Permitting and AI",
       "description": "In 2021 AoRa Development and Future Insight won the NYC DOB Hack the Building Code challenge. In 2026, DOB Buildings Bulletin 2026-003 opened the door to BIM code compliance software."
+    },
+    {
+      "slug": "grid-shortfall-triple-net-zero",
+      "date": "2026-12-15",
+      "title": "New York's grid is short by 2033. Buildings need their own answer.",
+      "summary": "NYISO projects New York's first statewide power shortfall. Here is what it means for developers and why triple net zero matters.",
+      "tag": "Triple net zero infrastructure",
+      "description": "NYISO projects a 225 megawatt statewide shortfall in 2033, growing past 1,850 by 2036. Why that makes on site energy a design requirement."
     }
   ]
 }
